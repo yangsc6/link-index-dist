@@ -1,0 +1,490 @@
+# yangsc · 运行报告
+
+**2027-01-02 20:50 北京时间**
+
+收录 **21** · 新增 **0** · 更新 **1** · 移除 **451** · 跳过 **1**
+
+## ⚠️ 未进源
+
+- 第 99 行 `https://github.com/phyasiko/wxread/tree/buildbash/ios-buildbash`：项目没有 GitHub Release
+
+## 本次变化
+
+- 🔁 **Fanqie Novel Downloader** 2026.12.30 → 2027.1.2
+- 🗑 **3Speak.tv - Acela**
+- 🗑 **3uFPSync-iOS**
+- 🗑 **A Cat's Tale**
+- 🗑 **Account Atlas**
+- 🗑 **ActiveGS iOS**
+- 🗑 **Adblock**
+- 🗑 **AerioTV**
+- 🗑 **AI Chat Smith++**
+- 🗑 **Aidoku**
+- 🗑 **AirBeep**
+- 🗑 **AirCard**
+- 🗑 **Alare**
+- 🗑 **AltStore**
+- 🗑 **AltStore**
+- 🗑 **AltStore (Alpha)**
+- 🗑 **Andarium**
+- 🗑 **Angel Aura Amethyst**
+- 🗑 **Angry Birds Space**
+- 🗑 **Angry Birds Star Wars**
+- 🗑 **AniBaka**
+- 🗑 **AniBee**
+- 🗑 **AniCh**
+- 🗑 **AnimeFlow**
+- 🗑 **Animeko**
+- 🗑 **Anonycord**
+- 🗑 **Antunes**
+- 🗑 **Apollo for Reddit**
+- 🗑 **APP**
+- 🗑 **AppDB**
+- 🗑 **Applesauce**
+- 🗑 **appwright**
+- 🗑 **ARMSX1**
+- 🗑 **ARMSX2**
+- 🗑 **ARMSX2 Nightly**
+- 🗑 **ARMSX3**
+- 🗑 **Asspp**
+- 🗑 **Atrasis**
+- 🗑 **AvPlay**
+- 🗑 **Awe**
+- 🗑 **Azula**
+- 🗑 **azusa-player**
+- 🗑 **Balatro**
+- 🗑 **Barcode Scanner**
+- 🗑 **Batman - The Telltale Series**
+- 🗑 **BCD**
+- 🗑 **Beans Music**
+- 🗑 **BeReal++**
+- 🗑 **BH Twitter**
+- 🗑 **BiliFast**
+- 🗑 **BiliSponsorBlock-ios**
+- 🗑 **BitChord**
+- 🗑 **BitLife**
+- 🗑 **Blackhole**
+- 🗑 **blurt.blog**
+- 🗑 **Breeze**
+- 🗑 **Browser**
+- 🗑 **BSD Brawl Stars**
+- 🗑 **BuildBox**
+- 🗑 **Bunny_Discord**
+- 🗑 **CA-High-FPS**
+- 🗑 **Camlo**
+- 🗑 **CapCut++**
+- 🗑 **CapCut++**
+- 🗑 **CarCanvas**
+- 🗑 **Carrot++**
+- 🗑 **CarWithin**
+- 🗑 **Cash App (FAKE)**
+- 🗑 **CBNote**
+- 🗑 **Celeste + Virtual Controller**
+- 🗑 **Celeste No Virtual Controller**
+- 🗑 **Chance**
+- 🗑 **Channels**
+- 🗑 **Charlie the Steak**
+- 🗑 **Chimera**
+- 🗑 **Chromium**
+- 🗑 **citra**
+- 🗑 **Clash-Dash**
+- 🗑 **Clip**
+- 🗑 **Clip**
+- 🗑 **Cloudn**
+- 🗑 **Code App**
+- 🗑 **CoolapkDesktop**
+- 🗑 **Countdown**
+- 🗑 **Cowabunga**
+- 🗑 **CupO-X**
+- 🗑 **Customize Search Engine**
+- 🗑 **Cyanide**
+- 🗑 **D2R Mobile**
+- 🗑 **Dartotsu**
+- 🗑 **Dead Cells+**
+- 🗑 **DebToIPA**
+- 🗑 **Deezer++**
+- 🗑 **Deflector**
+- 🗑 **Delta**
+- 🗑 **Delta**
+- 🗑 **Delta (Alpha)**
+- 🗑 **Delta iPac Edition**
+- 🗑 **Delta Lite Beta**
+- 🗑 **Deltarune**
+- 🗑 **Deltroid**
+- 🗑 **DjuuMusic**
+- 🗑 **DLiPA**
+- 🗑 **Doer**
+- 🗑 **DolphiniOS**
+- 🗑 **DolphiniOS**
+- 🗑 **DolphiniOS Non-JIT**
+- 🗑 **Dopamine**
+- 🗑 **DSMgr**
+- 🗑 **DukeX**
+- 🗑 **Duolingo++**
+- 🗑 **Dusklight**
+- 🗑 **Dylix**
+- 🗑 **EhPanda**
+- 🗑 **Elgato Stream Deck Mobile**
+- 🗑 **EmuPC**
+- 🗑 **emuThreeDS**
+- 🗑 **ePhone**
+- 🗑 **EscapeOS**
+- 🗑 **ESign**
+- 🗑 **eso**
+- 🗑 **eSound**
+- 🗑 **Facebook++**
+- 🗑 **Fall Guys**
+- 🗑 **Fathom**
+- 🗑 **Feather**
+- 🗑 **Feather**
+- 🗑 **Feather v1.0.5**
+- 🗑 **Feather v1.1.2**
+- 🗑 **Feather v1.1.3**
+- 🗑 **Feedback Assistant**
+- 🗑 **Filza Escaped**
+- 🗑 **Firebird Emu**
+- 🗑 **Five Nights at Freddy's**
+- 🗑 **Five Nights at Freddy's 2**
+- 🗑 **Five Nights at Freddy's 3**
+- 🗑 **Five Nights at Freddy's 4**
+- 🗑 **Five Nights at Freddy's: HW**
+- 🗑 **Five Nights at Freddy's: Sister Location**
+- 🗑 **Fladder**
+- 🗑 **Flap That Cat**
+- 🗑 **Flappy Bird**
+- 🗑 **Flappy Bird**
+- 🗑 **Flectar Mail**
+- 🗑 **Fleet Reader**
+- 🗑 **Flight Tracker +**
+- 🗑 **FlyCast**
+- 🗑 **FNAF World**
+- 🗑 **Fortnite**
+- 🗑 **Freddy Fazbear's Pizzeria Simulator**
+- 🗑 **Frida Code Manager (Root-Hide)**
+- 🗑 **Frida Code Manager (Root-Less)**
+- 🗑 **Frida Code Manager (Stock Alpha)**
+- 🗑 **Frida Code Manager (TrollStore)**
+- 🗑 **Friday Night Funkin'**
+- 🗑 **Friday Night Funkin: Psych Engine 0.6.3**
+- 🗑 **Friday Night Funkin: Psych Engine 0.7.3**
+- 🗑 **Friday Night Funkin: Psych Engine 1.0**
+- 🗑 **Friday Night Funkin: Psych Engine 1.0 Pre-Release**
+- 🗑 **FullGram**
+- 🗑 **Fur Affinity**
+- 🗑 **Gacha Club**
+- 🗑 **Games Fair**
+- 🗑 **GBA4iOS**
+- 🗑 **Genie++**
+- 🗑 **Geometry Dash**
+- 🗑 **GestaltEdit**
+- 🗑 **Getipa**
+- 🗑 **Ghost Remote**
+- 🗑 **GitVault**
+- 🗑 **GlobalRefresh**
+- 🗑 **Gnoix**
+- 🗑 **GuoDuo**
+- 🗑 **Hackers**
+- 🗑 **Haptics**
+- 🗑 **HD Flix (No Ads)**
+- 🗑 **HDmanager**
+- 🗑 **Helix**
+- 🗑 **Henge**
+- 🗑 **Hentai-Park**
+- 🗑 **HermesEnabler**
+- 🗑 **HGhubX**
+- 🗑 **Husk**
+- 🗑 **iBuilder**
+- 🗑 **iCreatePro**
+- 🗑 **iCube**
+- 🗑 **iDeck**
+- 🗑 **iDOS**
+- 🗑 **iFly**
+- 🗑 **Ignited**
+- 🗑 **ImageX**
+- 🗑 **iNDS**
+- 🗑 **iNDS**
+- 🗑 **Infinity Blade I**
+- 🗑 **Infinity Blade II**
+- 🗑 **Infinity Blade III**
+- 🗑 **INSAV**
+- 🗑 **InShot++**
+- 🗑 **Instagram (RyukGram)**
+- 🗑 **Instagram++**
+- 🗑 **iOS Gods iAP Cracker**
+- 🗑 **IPA Watch**
+- 🗑 **iPadn**
+- 🗑 **iPlistGen**
+- 🗑 **iRAM+**
+- 🗑 **iReloc**
+- 🗑 **Iridium**
+- 🗑 **iSH**
+- 🗑 **iTorrent**
+- 🗑 **iTorrent**
+- 🗑 **i短剧**
+- 🗑 **Jellume**
+- 🗑 **Jerkgram**
+- 🗑 **JHenTai**
+- 🗑 **Kazumi**
+- 🗑 **Kazumi-Swift**
+- 🗑 **KMusic**
+- 🗑 **Kodi**
+- 🗑 **Ksign**
+- 🗑 **Kumone**
+- 🗑 **lara-f2**
+- 🗑 **Layers**
+- 🗑 **LBox**
+- 🗑 **LemoNX**
+- 🗑 **Lensa: Photo Editor**
+- 🗑 **LightNovelShelf**
+- 🗑 **LiLite**
+- 🗑 **LinuxRunner**
+- 🗑 **LiquidGlassHelper**
+- 🗑 **LiveContainer - BETA NOT MEANT FOR USE YET**
+- 🗑 **LiveContainer Commit 8b6e503**
+- 🗑 **LiveContainer v2.1.2**
+- 🗑 **LocalSend**
+- 🗑 **Locus**
+- 🗑 **LogRide**
+- 🗑 **LSX4**
+- 🗑 **Luma Music**
+- 🗑 **macOS Icons**
+- 🗑 **Madari Media**
+- 🗑 **Madeira**
+- 🗑 **MAME4iOS**
+- 🗑 **Mangayomi**
+- 🗑 **ManicEMU**
+- 🗑 **MarcoMovie**
+- 🗑 **MD3Music**
+- 🗑 **MegaGames**
+- 🗑 **Melee-PC**
+- 🗑 **MeloX**
+- 🗑 **Meowzilla**
+- 🗑 **Messenger++**
+- 🗑 **MetricMeasurement**
+- 🗑 **MicDrop**
+- 🗑 **Minecraft**
+- 🗑 **Mini Metro**
+- 🗑 **Mini vMac**
+- 🗑 **MiniWatts**
+- 🗑 **Mirarr**
+- 🗑 **Misaka**
+- 🗑 **ModMyIPA**
+- 🗑 **Mori**
+- 🗑 **Mornye**
+- 🗑 **MoviePilot**
+- 🗑 **MoviePilot**
+- 🗑 **MoviePilotLite**
+- 🗑 **multi-muse**
+- 🗑 **MusicDL**
+- 🗑 **Musly**
+- 🗑 **MyDouyin**
+- 🗑 **MyDouyin**
+- 🗑 **MyFitnessPal++**
+- 🗑 **Nekularity**
+- 🗑 **NeriPlayer**
+- 🗑 **Nickel**
+- 🗑 **Nugget v1.0.1**
+- 🗑 **Nugget v2.0**
+- 🗑 **Null's Brawl**
+- 🗑 **Null's Royale**
+- 🗑 **NusaNX**
+- 🗑 **Nuvio**
+- 🗑 **Odyssey**
+- 🗑 **OldOS**
+- 🗑 **OldOS**
+- 🗑 **One**
+- 🗑 **OneApp**
+- 🗑 **Opaline**
+- 🗑 **Open Screen Sharing**
+- 🗑 **OpenMinis**
+- 🗑 **OpenParsec**
+- 🗑 **OpenUU**
+- 🗑 **Orca**
+- 🗑 **Orchard**
+- 🗑 **OrNET++**
+- 🗑 **Osu!lazer**
+- 🗑 **Palladium**
+- 🗑 **Paperback**
+- 🗑 **Party Knights - Drinking Game**
+- 🗑 **PhotoMath++**
+- 🗑 **PhotosBackup**
+- 🗑 **PicaComic**
+- 🗑 **PicaX**
+- 🗑 **Picsart++**
+- 🗑 **Pikapika**
+- 🗑 **piko**
+- 🗑 **PiliNara**
+- 🗑 **PiliPalaX**
+- 🗑 **PixAP**
+- 🗑 **Pixiv-SwiftUI**
+- 🗑 **Placard**
+- 🗑 **Play!**
+- 🗑 **Playport**
+- 🗑 **Pocket FPS — Zombies**
+- 🗑 **Pocket Runner**
+- 🗑 **Pocket8**
+- 🗑 **PojavLauncher**
+- 🗑 **PokeMMO**
+- 🗑 **PokeMMO PTS**
+- 🗑 **Polaris**
+- 🗑 **Pomelo**
+- 🗑 **Portal Mini**
+- 🗑 **PostBox**
+- 🗑 **Power Phone Clean**
+- 🗑 **PPSSPP**
+- 🗑 **PPSSPP**
+- 🗑 **Procreate Pocket**
+- 🗑 **Provenance**
+- 🗑 **Provenance**
+- 🗑 **Provenance**
+- 🗑 **Provenance Alpha**
+- 🗑 **PSX3IOS**
+- 🗑 **PureLive**
+- 🗑 **qBitControl**
+- 🗑 **RamBench**
+- 🗑 **Ready**
+- 🗑 **Recon Bolt Revived**
+- 🗑 **RedditDeluxe**
+- 🗑 **ReelFlow**
+- 🗑 **Relay**
+- 🗑 **RepoPocket**
+- 🗑 **RetroArch**
+- 🗑 **RetroArch**
+- 🗑 **Revenge**
+- 🗑 **RewindBox**
+- 🗑 **Rewound**
+- 🗑 **Reynard Browser**
+- 🗑 **Rich4Renew**
+- 🗑 **Roam Control**
+- 🗑 **Rush Hours**
+- 🗑 **RyukSign**
+- 🗑 **S2Arm**
+- 🗑 **SatellaJailed**
+- 🗑 **Scarlet**
+- 🗑 **SceneBox**
+- 🗑 **ScummVM**
+- 🗑 **Selene**
+- 🗑 **ServerBox**
+- 🗑 **Shirox**
+- 🗑 **Side Search**
+- 🗑 **SideInstaller**
+- 🗑 **Sideload Bypass (1)**
+- 🗑 **Sideload Bypass (2)**
+- 🗑 **SideStore**
+- 🗑 **SideStore**
+- 🗑 **Sileo Demo**
+- 🗑 **Silverphase**
+- 🗑 **Simple Live**
+- 🗑 **SimpleFrontend**
+- 🗑 **Sonic Mania**
+- 🗑 **Sonic Runners Revival**
+- 🗑 **SoundCloud**
+- 🗑 **Sparsebox**
+- 🗑 **sphere.**
+- 🗑 **Spotify (EeveeSpotify)**
+- 🗑 **Spotify++**
+- 🗑 **Spotube**
+- 🗑 **Spotube 5 (Legacy)**
+- 🗑 **SquadBlast**
+- 🗑 **Stanza Redux**
+- 🗑 **Stats**
+- 🗑 **StikDebug**
+- 🗑 **StikNES**
+- 🗑 **StossyCord**
+- 🗑 **Stremio**
+- 🗑 **Swiftgram v11.2**
+- 🗑 **Swiftlili**
+- 🗑 **Swipt**
+- 🗑 **Tab That Cat**
+- 🗑 **Taurine**
+- 🗑 **Taurine**
+- 🗑 **TDrive**
+- 🗑 **TendieMaker**
+- 🗑 **TendieMaker**
+- 🗑 **Tether**
+- 🗑 **Thermometer**
+- 🗑 **TikTok++**
+- 🗑 **TrollInstallerX**
+- 🗑 **TrollRecorder**
+- 🗑 **Tsumiru**
+- 🗑 **TunnelBox**
+- 🗑 **TwinDesk**
+- 🗑 **Twitch++**
+- 🗑 **Twitch++**
+- 🗑 **Ultimate Custom Night**
+- 🗑 **Unbound**
+- 🗑 **unc0ver**
+- 🗑 **Undertale**
+- 🗑 **Undertale Bits & Pieces**
+- 🗑 **Undertale Red & Yellow**
+- 🗑 **Undertale Yellow**
+- 🗑 **Unfold++**
+- 🗑 **UTM**
+- 🗑 **UTM**
+- 🗑 **UTM SE**
+- 🗑 **UTM SE v4.5.4**
+- 🗑 **UTM v4.5.4**
+- 🗑 **VCMI**
+- 🗑 **Venera Prime**
+- 🗑 **Venera-SSR**
+- 🗑 **VeneraNext**
+- 🗑 **VeneraX**
+- 🗑 **Vesper**
+- 🗑 **VK++**
+- 🗑 **VRCM**
+- 🗑 **WarpScout-X**
+- 🗑 **Washy's Adventure**
+- 🗑 **Watusi for WhatsApp**
+- 🗑 **Watusi for WhatsApp Duplicate**
+- 🗑 **Wayfurther**
+- 🗑 **WCLab**
+- 🗑 **WDB-Remove-Three-App-Limit**
+- 🗑 **WDBFontOverwrite**
+- 🗑 **WebA11Y**
+- 🗑 **Winston for Reddit**
+- 🗑 **WQ Files**
+- 🗑 **WQGuard**
+- 🗑 **WQToolkit**
+- 🗑 **WrapPin**
+- 🗑 **XMGO**
+- 🗑 **XPatcher**
+- 🗑 **Yattee**
+- 🗑 **yidaRule**
+- 🗑 **YT Music Ultimate**
+- 🗑 **YTLitePlus**
+- 🗑 **ZFeed**
+- 🗑 **ZhihuMinusMinus**
+- 🗑 **小果影视**
+- 🗑 **小浣熊阅读**
+- 🗑 **文析助手**
+- 🗑 **映匣 Yingxia**
+- 🗑 **看剧AI**
+- 🗑 **红果果**
+- 🗑 **红果独立版**
+- 🗑 **随身听书**
+
+## 收录清单（21）
+
+| 软件 | Bundle ID | 版本 | 最低 iOS | 大小 | 通道 | 资产 |
+|------|-----------|------|---------|------|------|------|
+| **3uFPSync-iOS** | `com.sociart.fpsync` | 1.1.0 | 15.0 | 9.43 MB | 正式 | `3uFPSync-iOS-1.1.0-unsigned.ipa` |
+| **AyuGram** | `org.ayugram.ios` | 13.5 | 15.0 | 114.32 MB | 正式 | `AyuGram-custom-230301.ipa` |
+| **BiliSail** | `dev.bilisail.bilisail` | 1.3.5 | 15.0 | 31.33 MB | 正式 | `BiliSail-1.3.5+4-ios-arm64-unsigned.ipa` |
+| **cilicili** | `com.rayc.cilicili` | 2.3.2 | 26.1 | 26.66 MB | 正式 | `bili-release-unsigned.ipa` |
+| **Cloudflare Best IP** | `com.sinspired.cloudflarebestip` | 2.5.6 | 15.0 | 20.59 MB | 正式 | `CloudflareBestIP-ios-device-unsigned.ipa` |
+| **DSH Go** | `io.github.ccch1mneyyy.dshgo` | 2.4.0 | 15.0 | 165.94 MB | 正式 | `dsh-go-2.4.0-ios-unsigned.ipa` |
+| **Erosion** | `com.jbdotparty.Erosion` | 1.0.19 | 26.0 | 7.15 MB | 正式 | `Erosion_v1.0.19_Bilingual.ipa` |
+| **Facet** | `com.huami.facet` | 0.4.12 | 16.0 | 4.05 MB | 正式 | `Facet_0.4.12.ipa` |
+| **Fanqie Novel Downloader** | `com.pofl.fanqienoveldownloader` | 2027.1.2 | 14.0 | 9.17 MB | 正式 | `FanqieNovelDownloader-2027.1.2-1109-Fanqie.Novel.Downloader.ipa` |
+| **GestaltX** | `com.huami.gestultx` | 1.2.4 | 26.0 | 6.81 MB | 正式 | `GestaltX_1.2.4.ipa` |
+| **HotCards** | `cn.naivetomcat.hotcards` | 1.4.0 | 16.0 | 5.12 MB | 正式 | `HotCards-unsigned.ipa` |
+| **LaunchShield** | `com.sociart.launchshield` | 0.4.5 | 17.0 | 3.19 MB | 正式 | `LaunchShield-0.4.5-unsigned.ipa` |
+| **PiliPlus** | `com.example.piliplus` | 2.2.2 | 15.0 | 24.27 MB | 正式 | `PiliPlus_ios_2.2.2+5791.ipa` |
+| **Proxly** | `top.canmoqiu.proxly` | 27.1.0 | 18.0 | 22.76 MB | 正式 | `Proxly-iOS-27.1.ipa` |
+| **Reza** | `app.swiftgram.ios` | 13.5 | 15.0 | 127.30 MB | 正式 | `Reza-13.5-b34676.ipa` |
+| **S001** | `app.asxw.s001.ios` | 3.0.0 | 26.1 | 10.80 MB | 正式 | `Swift-C001APK-unsigned.ipa` |
+| **TiebaPure** | `dev.infinityf4p.tiebapure` | 1.5.2 | 16.4 | 9.28 MB | 正式 | `TiebaPure-v1.5.2-unsigned.ipa` |
+| **WQManager** | `mumu.pduola.WQManager` | 0.7.3 | 26.0 | 1.75 MB | 正式 | `WQManager-0.7.3.ipa` |
+| **X** | `com.atebits.Tweetie2` | 12.53 | 15.4 | 267.26 MB | 正式 | `NeoFreeBird-sideloaded-X_6.12.0_12.53.ipa` |
+| **YouTube** | `com.google.ios.youtube` | 21.51.1 | 17.0 | 140.21 MB | 正式 | `YTKACE_1.3.2_YouTube_21.51.1.ipa` |
+| **抖多** | `me.rrmm.douduo` | 3.4.0 | 26.0 | 24.23 MB | 正式 | `DouDuo-3.4.0-unsigned.ipa` |

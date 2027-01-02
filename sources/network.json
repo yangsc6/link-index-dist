@@ -1,0 +1,66 @@
+{
+  "name": "yangsc · 网络工具",
+  "identifier": "com.yangsc6.link-index.network",
+  "subtitle": "网络工具分类 · 2 个应用",
+  "description": "yangsc 的「网络工具」分类源：2 个应用，由清单自动生成",
+  "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "sourceIcon": "https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "sourceicon": "https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "tintColor": "#3580F0",
+  "website": "https://github.com/yangsc6/link-index-dist",
+  "version": "1.0",
+  "apps": [
+    {
+      "name": "Cloudflare Best IP",
+      "bundleIdentifier": "com.sinspired.cloudflarebestip",
+      "developerName": "sinspired",
+      "subtitle": "CF 优选、proxyip 和真实代理检测，媒体和AI解锁检测，支持cmin2等网段扫描，提供桌面端和Android、iOS手机客户端。小测怡情，大测伤机。",
+      "localizedDescription": "Cloudflare Best IP（sinspired/CloudflareBestIP）：CF 优选、proxyip 和真实代理检测，媒体和AI解锁检测，支持cmin2等网段扫描，提供桌面端和Android、iOS手机客户端。小测怡情，大测伤机。",
+      "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/com.sinspired.cloudflarebestip.png?v=aaced841",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "2.5.6",
+          "date": "2026-12-30T13:11:33Z",
+          "downloadURL": "https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-ios-device-unsigned.ipa",
+          "size": 21586877,
+          "localizedDescription": "CloudflareBestIP 是 Cloudflare IP 优选与网络测速工具。本次发布包含桌面 GUI、Android、iOS 和 CLI 构建包。\n\n## Changelog\n### 性能优化\n* perf: 优化iOS底部抽屉 样式，避免和底部安全区产生割裂感\n* perf: 优化应用样式\n* perf: 加固Android 底部安全区算法，避免部分设备产生异常\n* perf: 继续优化iOS字体\n\n## iOS 安装说明\n\n默认 IPA 不能直接安装。请使用自己的 Apple ID/证书进行侧载，或根据设备系统版本选择 TrollStore 等兼容方案。安装方式和注意事项见 [iOS 安装指南](https://github.com/sinspired/CloudflareBestIP/blob/main/docs/ios-signing.md)。\n\n## 快捷下载\n\n![GitHub Downloads](https://img.shields.io/github/downloads/sinspired/CloudflareBestIP/v2.5.6/total?logo=github&label=当前版本下载次数&labelColor=black&color=green)\n\n<div align=\"left\">\n<table>\n<thead align=\"left\">\n<tr>\n<th>OS</th>\n<th>Download</th>\n</tr>\n</thead>\n<tbody align=\"left\">\n<tr>\n<td rowspan=\"2\">Windows</td>\n<td>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-windows-amd64-setup.exe\"><img src=\"https://img.shields.io/badge/Setup-x64-2d7d9a.svg?logo=windows11\"></a>\n<br>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-windows-amd64.exe\"><img src=\"https://img.shields.io/badge/Portable-x64-2d7d9a.svg?logo=windows11\"></a>\n</td>\n</tr>\n<tr>\n<td>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-windows-arm64-setup.exe\"><img src=\"https://img.shields.io/badge/Setup-ARM64-2d7d9a.svg?logo=windows11\"></a>\n<br>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-windows-arm64.exe\"><img src=\"https://img.shields.io/badge/Portable-ARM64-2d7d9a.svg?logo=windows11\"></a>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">macOS</td>\n<td>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-macos-arm64.app.zip\"><img src=\"https://img.shields.io/badge/App-Apple%20Silicon-000000.svg?logo=apple\"></a>\n</td>\n</tr>\n<tr>\n<td>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-macos-amd64.app.zip\"><img src=\"https://img.shields.io/badge/App-Intel%20",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.5.6",
+      "versionDate": "2026-12-30T13:11:33Z",
+      "size": 21586877,
+      "downloadURL": "https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-ios-device-unsigned.ipa",
+      "versionDescription": "CloudflareBestIP 是 Cloudflare IP 优选与网络测速工具。本次发布包含桌面 GUI、Android、iOS 和 CLI 构建包。\n\n## Changelog\n### 性能优化\n* perf: 优化iOS底部抽屉 样式，避免和底部安全区产生割裂感\n* perf: 优化应用样式\n* perf: 加固Android 底部安全区算法，避免部分设备产生异常\n* perf: 继续优化iOS字体\n\n## iOS 安装说明\n\n默认 IPA 不能直接安装。请使用自己的 Apple ID/证书进行侧载，或根据设备系统版本选择 TrollStore 等兼容方案。安装方式和注意事项见 [iOS 安装指南](https://github.com/sinspired/CloudflareBestIP/blob/main/docs/ios-signing.md)。\n\n## 快捷下载\n\n![GitHub Downloads](https://img.shields.io/github/downloads/sinspired/CloudflareBestIP/v2.5.6/total?logo=github&label=当前版本下载次数&labelColor=black&color=green)\n\n<div align=\"left\">\n<table>\n<thead align=\"left\">\n<tr>\n<th>OS</th>\n<th>Download</th>\n</tr>\n</thead>\n<tbody align=\"left\">\n<tr>\n<td rowspan=\"2\">Windows</td>\n<td>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-windows-amd64-setup.exe\"><img src=\"https://img.shields.io/badge/Setup-x64-2d7d9a.svg?logo=windows11\"></a>\n<br>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-windows-amd64.exe\"><img src=\"https://img.shields.io/badge/Portable-x64-2d7d9a.svg?logo=windows11\"></a>\n</td>\n</tr>\n<tr>\n<td>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-windows-arm64-setup.exe\"><img src=\"https://img.shields.io/badge/Setup-ARM64-2d7d9a.svg?logo=windows11\"></a>\n<br>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-windows-arm64.exe\"><img src=\"https://img.shields.io/badge/Portable-ARM64-2d7d9a.svg?logo=windows11\"></a>\n</td>\n</tr>\n<tr>\n<td rowspan=\"2\">macOS</td>\n<td>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-macos-arm64.app.zip\"><img src=\"https://img.shields.io/badge/App-Apple%20Silicon-000000.svg?logo=apple\"></a>\n</td>\n</tr>\n<tr>\n<td>\n<a href=\"https://github.com/sinspired/CloudflareBestIP/releases/download/v2.5.6/CloudflareBestIP-macos-amd64.app.zip\"><img src=\"https://img.shields.io/badge/App-Intel%20",
+      "beta": false,
+      "category": "utilities"
+    },
+    {
+      "name": "Proxly",
+      "bundleIdentifier": "top.canmoqiu.proxly",
+      "developerName": "CanMoqiu",
+      "subtitle": "Proxly 是基于 Flutter 的 Android / iOS 软路由代理管理客户端，支持 OpenClash、Nikki 及 Mihomo 兼容控制器，",
+      "localizedDescription": "Proxly（CanMoqiu/Proxly）：Proxly 是基于 Flutter 的 Android / iOS 软路由代理管理客户端，支持 OpenClash、Nikki 及 Mihomo 兼容控制器，提供运行状态与流量监控、代理与规则切换、连接管理、YAML 配置管理、快捷设置，并集成 Zashboard 与 SSH/SFTP 功能。",
+      "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/top.canmoqiu.proxly.png?v=fd99ab2c",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "27.1.0",
+          "date": "2027-01-01T13:45:55Z",
+          "downloadURL": "https://github.com/CanMoqiu/Proxly/releases/download/v27.1.0/Proxly-iOS-27.1.ipa",
+          "size": 23870696,
+          "localizedDescription": "## 更新内容\n\n- 配置备份新增代理组图标。恢复时可保留或替换同名组已有的图标。\n- 首次连接成功后后台静默检查软路由备份。\n- 原生规则页支持刷新规则提供者。\n- 修复原生页面的旗帜显示问题。\n- 优化连接页搜索和筛选组件。\n- 优化 Zashboard 与原生面板的设置同步。\n- 统一通知弹窗和 YAML 编辑器的深浅色配色。\n- 优化连接列表、规则搜索、实时日志和批量测速的性能。\n- 修复了已知问题。\n\n## 版本信息\n\n- 版本：27.1\n- 平台：Android 7.0+、iOS 18+\n- Android 通用 APK SHA-256：`e44a0c5cba937ca0097a73cd0cf31e6e7d469ef17de483a0b0711cd7de51d4d1`\n- Android ARM64 APK SHA-256：`17f8e7966d1c23eca4bd4dd8ea8249e9eda97d198e7d4b2c53db901bce35363e`\n- Android x86_64 APK SHA-256：`04c34d3840097b88e8eaad7ffb28ad6b903c9ec367c25a6000071717b9b454f6`\n- iOS IPA SHA-256：`3f8f9da19cc3121b543ad31e3d90d203ffd518a43dc0b26a4e42bc9f5929e88c`\n\n<details>\n<summary>English</summary>\n\n## Updates\n\n- Added proxy group icons to configuration backups. When restoring a backup, you can keep or replace the existing icons for groups with the same name.\n- Added a silent background check for router backups after the first successful connection.\n- Added rule provider refreshes to the native Rules page.\n- Fixed flag display issues in native panels.\n- Improved search and filter controls on the Connections page.\n- Improved settings synchronization between Zashboard and native panels.\n- Unified light and dark colors for notifications and the YAML editor.\n- Improved performance for connection lists, rule searches, live logs, and group latency tests.\n- Fixed known issues.\n\n## Version information\n\n- Version: 27.1\n- Platforms: Android 7.0+, iOS 18+\n- Android universal APK SHA-256: `e44a0c5cba937ca0097a73cd0cf31e6e7d469ef17de483a0b0711cd7de51d4d1`\n- Android ARM64 APK SHA-256: `17f8e7966d1c23eca4bd4dd8ea8249e9eda97d198e7d4b2c53db901bce35363e`\n- Android x86_64 APK SHA-256: `04c34d3840097b88e8eaad7ffb28ad6b903c9ec367c25a6000071717b9b454f6`\n- iOS IPA SHA-256: `3f8f9da19cc3121b543ad31e3d90d203ffd518a43dc0b26a4e42bc9f5929e88c`\n\n</details>",
+          "minOSVersion": "18.0"
+        }
+      ],
+      "version": "27.1.0",
+      "versionDate": "2027-01-01T13:45:55Z",
+      "size": 23870696,
+      "downloadURL": "https://github.com/CanMoqiu/Proxly/releases/download/v27.1.0/Proxly-iOS-27.1.ipa",
+      "versionDescription": "## 更新内容\n\n- 配置备份新增代理组图标。恢复时可保留或替换同名组已有的图标。\n- 首次连接成功后后台静默检查软路由备份。\n- 原生规则页支持刷新规则提供者。\n- 修复原生页面的旗帜显示问题。\n- 优化连接页搜索和筛选组件。\n- 优化 Zashboard 与原生面板的设置同步。\n- 统一通知弹窗和 YAML 编辑器的深浅色配色。\n- 优化连接列表、规则搜索、实时日志和批量测速的性能。\n- 修复了已知问题。\n\n## 版本信息\n\n- 版本：27.1\n- 平台：Android 7.0+、iOS 18+\n- Android 通用 APK SHA-256：`e44a0c5cba937ca0097a73cd0cf31e6e7d469ef17de483a0b0711cd7de51d4d1`\n- Android ARM64 APK SHA-256：`17f8e7966d1c23eca4bd4dd8ea8249e9eda97d198e7d4b2c53db901bce35363e`\n- Android x86_64 APK SHA-256：`04c34d3840097b88e8eaad7ffb28ad6b903c9ec367c25a6000071717b9b454f6`\n- iOS IPA SHA-256：`3f8f9da19cc3121b543ad31e3d90d203ffd518a43dc0b26a4e42bc9f5929e88c`\n\n<details>\n<summary>English</summary>\n\n## Updates\n\n- Added proxy group icons to configuration backups. When restoring a backup, you can keep or replace the existing icons for groups with the same name.\n- Added a silent background check for router backups after the first successful connection.\n- Added rule provider refreshes to the native Rules page.\n- Fixed flag display issues in native panels.\n- Improved search and filter controls on the Connections page.\n- Improved settings synchronization between Zashboard and native panels.\n- Unified light and dark colors for notifications and the YAML editor.\n- Improved performance for connection lists, rule searches, live logs, and group latency tests.\n- Fixed known issues.\n\n## Version information\n\n- Version: 27.1\n- Platforms: Android 7.0+, iOS 18+\n- Android universal APK SHA-256: `e44a0c5cba937ca0097a73cd0cf31e6e7d469ef17de483a0b0711cd7de51d4d1`\n- Android ARM64 APK SHA-256: `17f8e7966d1c23eca4bd4dd8ea8249e9eda97d198e7d4b2c53db901bce35363e`\n- Android x86_64 APK SHA-256: `04c34d3840097b88e8eaad7ffb28ad6b903c9ec367c25a6000071717b9b454f6`\n- iOS IPA SHA-256: `3f8f9da19cc3121b543ad31e3d90d203ffd518a43dc0b26a4e42bc9f5929e88c`\n\n</details>",
+      "beta": false,
+      "category": "utilities"
+    }
+  ]
+}

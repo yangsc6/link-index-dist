@@ -1,0 +1,258 @@
+{
+  "name": "yangsc · 效率与辅助",
+  "identifier": "com.yangsc6.link-index.utility.accel",
+  "subtitle": "效率与辅助分类 · 8 个应用",
+  "description": "yangsc 的「效率与辅助」分类源：8 个应用，由清单自动生成",
+  "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "sourceIcon": "https://gh-proxy.com/https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "sourceicon": "https://gh-proxy.com/https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "tintColor": "#3580F0",
+  "website": "https://github.com/yangsc6/link-index-dist",
+  "version": "1.0",
+  "apps": [
+    {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.sociart.fpsync",
+      "developerName": "soci-art",
+      "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3",
+      "localizedDescription": "3uFPSync-iOS（soci-art/3uFPSync-iOS）：移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/com.sociart.fpsync.png?v=23deebc4",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "1.1.0",
+          "date": "2026-12-29T09:43:28Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+          "size": 9889565,
+          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。**\n> iOS 15/16 系统如果遇到问题，请更新到[预发行版本](https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build10)。\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0\n\n## 修复内容\n\n### iOS 15/16 授权与安装\n- 修复 iOS 15/16「设备授权 / 重新授权」报 `code=15 InvalidService`（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示\n- classic `com.apple.atc` 不再发送 RSDCheckin（该消息只属于 iOS 17+ 的 `.shim.remote` 服务），修复 ATC 帧错位\n- 重新授权完成后直接结束，不再进入 IPA 处理阶段\n- 经典路径安装遇 keybag 授权类失败（`e8008018` / `ApplicationVerificationFailed` / code signature / keybag 等）时，自动执行一次授权同步并重试安装\n- 授权后离线安装：跳过在线授权，阶段/日志显示「使用已保存的设备授权」「已授权，跳过 step2 / ATC / step3 在线认证」\n- classic ATC 的 TLS 读写等待改为 25 s / 15 s（原 8 s），超时统一由 30 s watchdog 判定；明文 ATC 读超时 3 s → 10 s\n- 修复 classic ATC 连接与 AFC socket 未关闭的问题\n- 取消安装时统一显示「已取消」，不再显示底层 socket / AFC 原始错误\n\n### 免 VPN 直连\n- 免 VPN 直连（ldprobe + CoreDeviceProxy）仅限 iOS 26.4 及以上；iOS 17–26.3 复合配对直接走远程配对 + 回环，纯传统配对给出「需要远程配对」提示\n- 主页状态：iOS 17–26.3 显示「免 VPN · 需 iOS 26.4+」；iOS 15/16 显示「iOS 15/16 · 需开启回环」\n\n### 其它\n- 授权状态（首次授权时间）继续保存在 Keychain，按 3u / i4 分开；卸载、重装、更换或清除配对文件不会清除授权状态\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（需开启内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 尚未真机验证\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-unsigned.ipa`）：\n`541a2833b5d21d0a7b580ccad0c23120d9a5375408a71b494e44949125f3e721`\n",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "1.1.0",
+      "versionDate": "2026-12-29T09:43:28Z",
+      "size": 9889565,
+      "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0/3uFPSync-iOS-1.1.0-unsigned.ipa",
+      "versionDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0.en.md)\n\n> [!WARNING]\n> **iOS 15/16 的 classic 首次授权、TLS ATC 仍未真机验证（本次修复依据 issue #16 的日志与代码路径核对）。**\n> iOS 15/16 系统如果遇到问题，请更新到[预发行版本](https://github.com/soci-art/3uFPSync-iOS/releases/tag/v1.1.0-build10)。\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n# 3uFPSync-iOS v1.1.0\n\n## 修复内容\n\n### iOS 15/16 授权与安装\n- 修复 iOS 15/16「设备授权 / 重新授权」报 `code=15 InvalidService`（issue #16）：设备授权改为走 classic 回环路径（此前被排除，落入 iOS 17+ 的 CoreDeviceProxy / RSD 路径）；缺 classic 配对或 10.7.0.1:62078 不可达时给出明确提示\n- classic `com.apple.atc` 不再发送 RSDCheckin（该消息只属于 iOS 17+ 的 `.shim.remote` 服务），修复 ATC 帧错位\n- 重新授权完成后直接结束，不再进入 IPA 处理阶段\n- 经典路径安装遇 keybag 授权类失败（`e8008018` / `ApplicationVerificationFailed` / code signature / keybag 等）时，自动执行一次授权同步并重试安装\n- 授权后离线安装：跳过在线授权，阶段/日志显示「使用已保存的设备授权」「已授权，跳过 step2 / ATC / step3 在线认证」\n- classic ATC 的 TLS 读写等待改为 25 s / 15 s（原 8 s），超时统一由 30 s watchdog 判定；明文 ATC 读超时 3 s → 10 s\n- 修复 classic ATC 连接与 AFC socket 未关闭的问题\n- 取消安装时统一显示「已取消」，不再显示底层 socket / AFC 原始错误\n\n### 免 VPN 直连\n- 免 VPN 直连（ldprobe + CoreDeviceProxy）仅限 iOS 26.4 及以上；iOS 17–26.3 复合配对直接走远程配对 + 回环，纯传统配对给出「需要远程配对」提示\n- 主页状态：iOS 17–26.3 显示「免 VPN · 需 iOS 26.4+」；iOS 15/16 显示「iOS 15/16 · 需开启回环」\n\n### 其它\n- 授权状态（首次授权时间）继续保存在 Keychain，按 3u / i4 分开；卸载、重装、更换或清除配对文件不会清除授权状态\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（需开启内置回环或 LocalDevVPN，10.7.0.1:62078 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限；无权限时使用 LocalDevVPN 或外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 尚未真机验证\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-unsigned.ipa`）：\n`541a2833b5d21d0a7b580ccad0c23120d9a5375408a71b494e44949125f3e721`\n",
+      "beta": false,
+      "category": "developer"
+    },
+    {
+      "name": "DSH Go",
+      "bundleIdentifier": "io.github.ccch1mneyyy.dshgo",
+      "developerName": "ccch1mneyyy",
+      "subtitle": "dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电",
+      "localizedDescription": "DSH Go（ccch1mneyyy/dsh-Go）：dsh-go — DeepSeek Harness Claude Code Codex Antigravity等Agent装进口袋：手机本机运行，也能遥控你的电脑。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/io.github.ccch1mneyyy.dshgo.png?v=667047e4",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "2.4.0",
+          "date": "2027-01-01T15:49:15Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+          "size": 173999024,
+          "localizedDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\nAndroid arm64 内置运行时 · Bundled runtime  `r17-dsh0.3.0-rc.2-node24.22.3-ubuntu24.04.5-2bc66a5cfd92`\n\n### 中文\n\n- **弹窗换新** 对话框和提示条改成毛玻璃，从小到大轻轻弹出，关闭时缩小淡出。Android 上输入法诊断、安装更新、Root 授权和手机操控的老式黑框弹窗换成了同一套圆角卡片。\n- **更容易关掉** 点弹窗旁边就是取消，有没保存的内容会先问一句。电脑上按 Esc 先关最上面的弹窗，再一页页返回。\n- **提示条不挡输入** 提示条会停在输入框和麦克风上方，到时间自动消失，点一下也能关。\n- **宽表格** 左右滑动表格和代码块时，不会再带出侧栏。表格第一列更窄，右侧还有内容时会淡出提示。\n- **文案精简** 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。\n- **文件预览** 点对话里的文件卡片就能预览。蜂巢任务的产出改用整页预览，支持网页、大文件和 Word、PPT 正文。\n- **连接与恢复** 修复切换主机或对话后看到旧内容、断线后仍显示在线等问题。正在运行的 DSH 会自动补连。\n- **本机引擎** 修复长任务、安装和切回前台时引擎被重启的问题。iOS 会按可用内存放宽引擎的内存上限。\n- **蜂巢跨设备** 手机和电脑能更准确地认出同一台设备，也能发现电脑上已安装的 Agent。\n\niOS 和鸿蒙安装包未签名，需要自己签名后安装。Mac 版未经 Apple 公证，第一次打开请在「系统设置 › 隐私与安全性」里放行。\n\n### English\n\n- **New dialogs** Dialogs and notices are now frosted glass. They spring open from a smaller size and shrink away as they fade. On Android, the old black-framed prompts for keyboard diagnostics, updates, root acc",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "2.4.0",
+      "versionDate": "2027-01-01T15:49:15Z",
+      "size": 173999024,
+      "downloadURL": "https://gh-proxy.com/https://github.com/ccch1mneyyy/dsh-Go/releases/download/v2.4.0/dsh-go-2.4.0-ios-unsigned.ipa",
+      "versionDescription": "**手机安装：只需下载 [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk)。**\n\n**Windows 桌面端一键安装包：下载 [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe)。**\n\n`update.json` 和 `SHA256SUMS` 供自动更新与校验使用，无需手动下载。GitHub 自动生成的 Source code 是源码包，不是安装包。\n\n**Install on your phone: download [`dsh-go-2.4.0-arm64.apk`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-2.4.0-arm64.apk).**\n\n**Windows desktop one-click installer: download [`dsh-go-windows-x64-2.4.0-setup.exe`](https://github.com/ccch1mneyyy/dsh-go/releases/download/v2.4.0/dsh-go-windows-x64-2.4.0-setup.exe).**\n\n`update.json` and `SHA256SUMS` support automatic updates and verification. You do not need to download them manually. GitHub's Source code archives are not installers.\n\n⭐ 喜欢 DSH Go 的话，[给仓库点个 Star](https://github.com/ccch1mneyyy/dsh-go) 支持一下 · Like DSH Go? [Star the repository](https://github.com/ccch1mneyyy/dsh-go) — it really helps.\n\nAndroid arm64 内置运行时 · Bundled runtime  `r17-dsh0.3.0-rc.2-node24.22.3-ubuntu24.04.5-2bc66a5cfd92`\n\n### 中文\n\n- **弹窗换新** 对话框和提示条改成毛玻璃，从小到大轻轻弹出，关闭时缩小淡出。Android 上输入法诊断、安装更新、Root 授权和手机操控的老式黑框弹窗换成了同一套圆角卡片。\n- **更容易关掉** 点弹窗旁边就是取消，有没保存的内容会先问一句。电脑上按 Esc 先关最上面的弹窗，再一页页返回。\n- **提示条不挡输入** 提示条会停在输入框和麦克风上方，到时间自动消失，点一下也能关。\n- **宽表格** 左右滑动表格和代码块时，不会再带出侧栏。表格第一列更窄，右侧还有内容时会淡出提示。\n- **文案精简** 全 App 的说明缩短，只留下要点。删除、费用、隐私和权限提醒都还在。更新、诊断、反馈草稿等页面也重新排过。\n- **文件预览** 点对话里的文件卡片就能预览。蜂巢任务的产出改用整页预览，支持网页、大文件和 Word、PPT 正文。\n- **连接与恢复** 修复切换主机或对话后看到旧内容、断线后仍显示在线等问题。正在运行的 DSH 会自动补连。\n- **本机引擎** 修复长任务、安装和切回前台时引擎被重启的问题。iOS 会按可用内存放宽引擎的内存上限。\n- **蜂巢跨设备** 手机和电脑能更准确地认出同一台设备，也能发现电脑上已安装的 Agent。\n\niOS 和鸿蒙安装包未签名，需要自己签名后安装。Mac 版未经 Apple 公证，第一次打开请在「系统设置 › 隐私与安全性」里放行。\n\n### English\n\n- **New dialogs** Dialogs and notices are now frosted glass. They spring open from a smaller size and shrink away as they fade. On Android, the old black-framed prompts for keyboard diagnostics, updates, root acc",
+      "beta": false,
+      "permissions": [
+        {
+          "type": "camera",
+          "usageDescription": "Takes photos to send to DSH as attachments."
+        },
+        {
+          "type": "microphone",
+          "usageDescription": "Used for voice input."
+        },
+        {
+          "type": "location",
+          "usageDescription": "Reads your location for requests you approve. If you enable background location protection, location updates support active on-device tasks; the protection feature does not store or send coordinates."
+        },
+        {
+          "type": "contacts",
+          "usageDescription": "Looks up or adds contacts when you approve a request from the on-device engine."
+        },
+        {
+          "type": "photos",
+          "usageDescription": "Picks images to send to DSH as attachments."
+        },
+        {
+          "type": "reminders",
+          "usageDescription": "Reads or changes reminders when you approve a request from the on-device engine."
+        },
+        {
+          "type": "speech-recognition",
+          "usageDescription": "Turns voice input into text. Where the phone can't do it by itself, the audio goes to Apple's speech service."
+        },
+        {
+          "type": "calendars",
+          "usageDescription": "Opens the calendar editor when you approve adding an event."
+        }
+      ],
+      "category": "developer"
+    },
+    {
+      "name": "3uFPSync-iOS",
+      "bundleIdentifier": "com.capbeard.ipasource.soci-art-3ufpsync-ios",
+      "developerName": "soci-art",
+      "subtitle": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环",
+      "localizedDescription": "移植上游 3uFPSync，支持 aid 原生加密 IPA 与 3uTools c1f2 双通道安装，内置无线配对与回环。 Port of upstream 3uFPSync with aid native encrypted IPA + 3uTools c1f2 dual-channel install, on-device wireless pairing and built-in loopback.\n\n项目主页：https://github.com/soci-art/3uFPSync-iOS\n\n【最新版更新内容】\n简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build10.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n## 修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 classic ATC 在 TLS 握手后被设备立即关闭、发送 RequestingSync 超时的问题（issue #18）\n- 修复 iOS 15/16 首次授权时闪退的问题（issue #18）\n- 修复 iOS 15/16 网络 lockdown 下服务连接在 TLS 握手后被设备立即断开（缺少 heartbeat 会话）导致授权、安装失败的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build10-unsigned.ipa`，build 10）：\n`50bb4fce137471c0b192ff34e5fa050c7002415108b3fb269ff4be96695f37e6`",
+      "iconURL": "https://avatars.githubusercontent.com/u/94174242?v=4",
+      "tintColor": "#3B82F6",
+      "category": "developer",
+      "version": "1.1.0-build10",
+      "versionDate": "2026-12-31T06:09:14Z",
+      "versionDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build10.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n## 修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 classic ATC 在 TLS 握手后被设备立即关闭、发送 RequestingSync 超时的问题（issue #18）\n- 修复 iOS 15/16 首次授权时闪退的问题（issue #18）\n- 修复 iOS 15/16 网络 lockdown 下服务连接在 TLS 握手后被设备立即断开（缺少 heartbeat 会话）导致授权、安装失败的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build10-unsigned.ipa`，build 10）：\n`50bb4fce137471c0b192ff34e5fa050c7002415108b3fb269ff4be96695f37e6`",
+      "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build10/3uFPSync-iOS-1.1.0-build10-unsigned.ipa",
+      "size": 9892501,
+      "versions": [
+        {
+          "version": "1.1.0-build10",
+          "date": "2026-12-31T06:09:14Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/soci-art/3uFPSync-iOS/releases/download/v1.1.0-build10/3uFPSync-iOS-1.1.0-build10-unsigned.ipa",
+          "size": 9892501,
+          "localizedDescription": "简体中文 | [English](https://github.com/soci-art/3uFPSync-iOS/blob/main/docs/RELEASE-1.1.0-build10.en.md)\n\n> [!WARNING]\n> **此版本为针对 iOS 15/16 系统的修复版本，iOS 17 及以上系统可以忽略。**\n> 遇到问题请提交到仓库 issues：https://github.com/soci-art/3uFPSync-iOS/issues\n\n## 修复内容\n\n- 修复 iOS 15/16 开启 LocalDevVPN 后仍显示「隧道未连接」、安装阶段 0 报「无法连接配对端口 10.7.0.1:62078」的问题\n- 修复 iOS 15/16 点击「设备授权 / 重新授权」后 App 闪退的问题（issue #18）\n- 修复 iOS 15/16 安装流程结束时报错退出的问题\n- 修复 iOS 15/16 授权时提示「响应包被截断」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 授权时提示「无法取得 SecIdentity」导致授权失败的问题（issue #18）\n- 修复 iOS 15/16 classic ATC 在 TLS 握手后被设备立即关闭、发送 RequestingSync 超时的问题（issue #18）\n- 修复 iOS 15/16 首次授权时闪退的问题（issue #18）\n- 修复 iOS 15/16 网络 lockdown 下服务连接在 TLS 握手后被设备立即断开（缺少 heartbeat 会话）导致授权、安装失败的问题（issue #18）\n- iOS 15/16 安装阶段增加超时，不再无限等待\n\n## 兼容性\n\n- 最低系统：iOS 15.0\n- iOS 15/16：classic 回环路径（内置回环或 LocalDevVPN，`10.7.0.1:62078` 可达）\n- iOS 17/18/26/27：RSD / RemotePairing；免 VPN 直连需 iOS 26.4+\n- 无线配对：iOS 27\n\n## 已知限制\n\n- 内置回环需要签名带 NetworkExtension 权限（packet-tunnel-provider 与 allow-vpn）；无权限时请用 LocalDevVPN 或其它外部回环\n- 其他账户加密的 IPA 需要填写源 FairPlay 凭证\n- aid 路线已移除\n- iOS 15/16 的 classic 首次授权、TLS ATC 仍在真机验证中\n\n## 校验\n\nSHA-256（`3uFPSync-iOS-1.1.0-build10-unsigned.ipa`，build 10）：\n`50bb4fce137471c0b192ff34e5fa050c7002415108b3fb269ff4be96695f37e6`"
+        }
+      ]
+    },
+    {
+      "name": "GitVault",
+      "bundleIdentifier": "com.capbeard.ipasource.yfgqh-gitvault",
+      "developerName": "yfgqh",
+      "subtitle": "GitVault - GitHub curated for Chinese developers (SwiftUI + ",
+      "localizedDescription": "GitVault - GitHub curated for Chinese developers (SwiftUI + SwiftData)\n\n项目主页：https://github.com/yfgqh/gitvault\n当前 Release：https://github.com/yfgqh/gitvault/releases/tag/v3.7.1\n\n【最新版更新内容】\n## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/yfgqh/gitvault/main/GitVault/Resources/Assets.xcassets/AppIcon.appiconset/AppIcon.png",
+      "tintColor": "#F05060",
+      "category": "developer",
+      "version": "3.7.1",
+      "versionDate": "2026-11-28T13:50:56Z",
+      "versionDescription": "## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在",
+      "downloadURL": "https://gh-proxy.com/https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
+      "size": 2677959,
+      "versions": [
+        {
+          "version": "3.7.1",
+          "date": "2026-11-28T13:50:56Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/yfgqh/gitvault/releases/download/v3.7.1/GitVault-3.7.1-unsigned.ipa",
+          "size": 2677959,
+          "localizedDescription": "## GitVault 3.7.1\n\n### 移除\n- 删除「收藏库体检」功能：工具区入口与整个页面一并移除\n\n### 当前「我的 → 工具」保留四项\n- Star 同步\n- 成就徽章\n- 离线搜索\n- 分享收藏夹\n\n### 说明\n- 最低支持 iOS 16.0\n- 收藏数据不受影响：文件夹、笔记、四态标记都还在"
+        }
+      ]
+    },
+    {
+      "name": "Dylix",
+      "bundleIdentifier": "com.xuegao.theosmobilecompiler",
+      "developerName": "yangokok886",
+      "subtitle": "iPhone / iPad 上的 AI 插件开发工作台",
+      "localizedDescription": "原生 iOS 插件开发工作台：在手机上管理源码、编辑代码，调用内嵌 Clang / LLD 和 Logos 生成本机编译的 dylib 与 deb；AI 助手可按权限读取头文件、解释代码并修改项目。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Dylix/icon.webp",
+      "tintColor": "#F0D080",
+      "category": "developer",
+      "version": "1.1.4",
+      "versionDate": "2026-11-22T07:30:21Z",
+      "versionDescription": "# Dylix 1.1.4（284）\n\n1. 优化上下文与缓存：保留稳定请求前缀，完善缓存用量统计和长会话上下文处理，减少重复读取与循环执行。\n2. 完善会话交互：区分空消息续接与普通发送，支持任务执行中补充或修正消息，改进中断后的任务衔接。\n3. 修复项目关联：普通聊天、头文件导出和分享文件会话关联项目时继续使用原会话，保留聊天、附件与任务记录。\n4. 完善协议适配：调整 Anthropic 缓存标记及流式用量处理，保留原始会话证据，区分本地估算与服务商计费用量。\n5. 更新构建与启动配置：使用 Xcode 自带 iOS 27.2 SDK，修复新 SDK 下的场景启动配置，统一版本为 1.1.4（284）。\n\n配套 FLEX 插件版本保持 1.0.3。开源版不包含私有提示词上传服务、后端或个人凭据。\n\n验证范围与结果见 [1.1.4 发布验证](RELEASE_1.1.4_VALIDATION.md)。IPA 为待证书重签名安装包。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/yangokok886/dylix/releases/download/v1.1.4/Dylix-1.1.4-build284-opensource-unsigned.ipa",
+      "size": 103764788,
+      "versions": [
+        {
+          "version": "1.1.4",
+          "date": "2026-11-22T07:30:21Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/yangokok886/dylix/releases/download/v1.1.4/Dylix-1.1.4-build284-opensource-unsigned.ipa",
+          "size": 103764788,
+          "localizedDescription": "# Dylix 1.1.4（284）\n\n1. 优化上下文与缓存：保留稳定请求前缀，完善缓存用量统计和长会话上下文处理，减少重复读取与循环执行。\n2. 完善会话交互：区分空消息续接与普通发送，支持任务执行中补充或修正消息，改进中断后的任务衔接。\n3. 修复项目关联：普通聊天、头文件导出和分享文件会话关联项目时继续使用原会话，保留聊天、附件与任务记录。\n4. 完善协议适配：调整 Anthropic 缓存标记及流式用量处理，保留原始会话证据，区分本地估算与服务商计费用量。\n5. 更新构建与启动配置：使用 Xcode 自带 iOS 27.2 SDK，修复新 SDK 下的场景启动配置，统一版本为 1.1.4（284）。\n\n配套 FLEX 插件版本保持 1.0.3。开源版不包含私有提示词上传服务、后端或个人凭据。\n\n验证范围与结果见 [1.1.4 发布验证](RELEASE_1.1.4_VALIDATION.md)。IPA 为待证书重签名安装包。"
+        }
+      ]
+    },
+    {
+      "name": "Orca",
+      "bundleIdentifier": "com.thm.orcaios",
+      "developerName": "huami1314",
+      "subtitle": "iPhone client for Orca, the agent development environment",
+      "localizedDescription": "Community-maintained iPhone client for Orca, the agent development environment: pair with Orca on your Mac and chat with agents, follow their tool calls and run commands in an embedded Ghostty terminal, with Live Activities, Picture in Picture and push notifications when the app is closed. Requires iOS 26 and a Mac running Orca.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Orca/icon.webp",
+      "tintColor": "#151619",
+      "category": "developer",
+      "version": "0.2.1",
+      "versionDate": "2026-12-26T16:23:01Z",
+      "versionDescription": "### Added\n\n- A Usage widget for the Home Screen, small and medium: an agent's limits, how full they are and when they reset, with a button that has the computer read them again. It needs an app group from whoever signs the app.\n- A space in the empty field takes the suggested prompt, as a swipe does, and the suggestion says so.\n\n### Changed\n\n- Writing is always in the card, with the model beside the +. The one-line form used while the phone stood half open is gone.\n- Beside a list on an unfolded iPhone Duo, the composer rests level with the list's bar.\n\n### Fixed\n\n- The relay session was let go about half a minute after leaving the app, so coming back meant connecting again. It is kept, as before 0.2.0.\n- A chat whose model choices couldn't be read as it opened offered only the agent in its menu until a turn ended. They are read again.\n- A long chat could scroll up by itself a moment after it opened.\n- A message of only a file showed twice after it was sent.\n- A queued message showed no buttons and no sign of waiting until the computer had listed it. It shows as on its way.\n- The model chip could overlap the words in the composer on iPhone Duo.\n\n\n---\n\n## What's Changed\n* fix(composer): stop the model chip overlapping the text on iPhone Duo by @Ssiswent in https://github.com/huami1314/orca-ios/pull/9\n* fix(chat): stop a file-only message showing twice after it is sent by @Ssiswent in https://github.com/huami1314/orca-ios/pull/10\n* fix(chat): stop a long chat scrolling up by itself after it opens by @Ssiswent in https://github.com/huami1314/orca-ios/pull/12\n* feat(home): add a Home Screen usage widget with a refresh button by @Ssiswent in https://github.com/huami1314/orca-ios/pull/15\n\n## New Contributors\n* @Ssiswent made their first contribution in https://github.com/huami1314/orca-ios/pull/9\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.2.0...v0.2.1",
+      "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
+      "size": 20966216,
+      "versions": [
+        {
+          "version": "0.2.1",
+          "date": "2026-12-26T16:23:01Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/huami1314/orca-ios/releases/download/v0.2.1/Orca-iOS-v0.2.1-unsigned.ipa",
+          "size": 20966216,
+          "localizedDescription": "### Added\n\n- A Usage widget for the Home Screen, small and medium: an agent's limits, how full they are and when they reset, with a button that has the computer read them again. It needs an app group from whoever signs the app.\n- A space in the empty field takes the suggested prompt, as a swipe does, and the suggestion says so.\n\n### Changed\n\n- Writing is always in the card, with the model beside the +. The one-line form used while the phone stood half open is gone.\n- Beside a list on an unfolded iPhone Duo, the composer rests level with the list's bar.\n\n### Fixed\n\n- The relay session was let go about half a minute after leaving the app, so coming back meant connecting again. It is kept, as before 0.2.0.\n- A chat whose model choices couldn't be read as it opened offered only the agent in its menu until a turn ended. They are read again.\n- A long chat could scroll up by itself a moment after it opened.\n- A message of only a file showed twice after it was sent.\n- A queued message showed no buttons and no sign of waiting until the computer had listed it. It shows as on its way.\n- The model chip could overlap the words in the composer on iPhone Duo.\n\n\n---\n\n## What's Changed\n* fix(composer): stop the model chip overlapping the text on iPhone Duo by @Ssiswent in https://github.com/huami1314/orca-ios/pull/9\n* fix(chat): stop a file-only message showing twice after it is sent by @Ssiswent in https://github.com/huami1314/orca-ios/pull/10\n* fix(chat): stop a long chat scrolling up by itself after it opens by @Ssiswent in https://github.com/huami1314/orca-ios/pull/12\n* feat(home): add a Home Screen usage widget with a refresh button by @Ssiswent in https://github.com/huami1314/orca-ios/pull/15\n\n## New Contributors\n* @Ssiswent made their first contribution in https://github.com/huami1314/orca-ios/pull/9\n\n**Full Changelog**: https://github.com/huami1314/orca-ios/compare/v0.2.0...v0.2.1"
+        }
+      ]
+    },
+    {
+      "name": "RepoPocket",
+      "bundleIdentifier": "com.wm0104.RepoPocket",
+      "developerName": "wm0104",
+      "subtitle": "在 iPhone、iPad 上浏览 GitHub 与管理 Git 项目",
+      "localizedDescription": "借助 Codex 辅助开发的 iOS 简易 GitHub 工具：浏览仓库与代码、编辑提交、管理发行版与 Actions，并支持本地 Git 操作。",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/RepoPocket/icon.webp",
+      "tintColor": "#1080F0",
+      "category": "developer",
+      "version": "1.2.9",
+      "versionDate": "2026-12-01T22:00:32Z",
+      "versionDescription": "新增相册照片上传\n\n支持仓库上传、本地项目导入和 Issue／PR 评论插图。",
+      "downloadURL": "https://gh-proxy.com/https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
+      "size": 13588573,
+      "versions": [
+        {
+          "version": "1.2.9",
+          "date": "2026-12-01T22:00:32Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/wm0104/RepoPocket/releases/download/v1.2.9/RepoPocket.ipa",
+          "size": 13588573,
+          "localizedDescription": "新增相册照片上传\n\n支持仓库上传、本地项目导入和 Issue／PR 评论插图。"
+        }
+      ]
+    },
+    {
+      "name": "StikDebug",
+      "bundleIdentifier": "com.stik.stikdebug",
+      "developerName": "StikDebug",
+      "subtitle": "On-device JIT enabler and device toolbox.",
+      "localizedDescription": "An on-device debugger and developer toolbox for iOS versions 17.4+ powered by idevice. Note: requires LocalDevVPN and cannot be used inside LiveContainer to enable JIT for that same LiveContainer.",
+      "iconURL": "https://gh-proxy.com/https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/StikDebug/icon.webp",
+      "tintColor": "#4080F0",
+      "category": "developer",
+      "version": "3.4.0",
+      "versionDate": "2026-12-16T06:07:23Z",
+      "versionDescription": "* Yet another loopback VPN migration\r\n* Proper Apple TV support\r\n* Misc fixes, including #507\r\n\r\n## What's Changed\r\n* feat: add Swipterm to supported apps by @nekohasekai in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n## New Contributors\r\n* @nekohasekai made their first contribution in https://github.com/StikDebug/StikDebug/pull/505\r\n\r\n**Full Changelog**: https://github.com/StikDebug/StikDebug/compare/3.3.0...3.4.0",
+      "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+      "size": 17399661,
+      "versions": [
+        {
+          "version": "3.4.0",
+          "date": "2026-12-16T06:09:21Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.4.0/StikDebug-3.4.0.ipa",
+          "size": 17399661,
+          "localizedDescription": "StikDebug upstream release 3.4.0; embedded app version 3.4.0. Requires iOS 17.4 or later."
+        },
+        {
+          "version": "3.3.0",
+          "date": "2026-12-10T01:28:35Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.3.0/StikDebug-3.3.0.ipa",
+          "size": 17353262,
+          "localizedDescription": "StikDebug upstream release 3.3.0; embedded app version 3.3.0. Requires iOS 17.4 or later."
+        },
+        {
+          "version": "3.2.2",
+          "date": "2026-11-08T22:07:37Z",
+          "downloadURL": "https://gh-proxy.com/https://github.com/StikDebug/StikDebug/releases/download/3.2.2/StikDebug-3.2.2.ipa",
+          "size": 16924687,
+          "localizedDescription": "StikDebug upstream release 3.2.2; embedded app version 3.2.2. Requires iOS 17.4 or later."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,814 @@
+{
+  "name": "yangsc · 社交社区",
+  "identifier": "com.yangsc6.link-index.social",
+  "subtitle": "社交社区分类 · 23 个应用",
+  "description": "yangsc 的「社交社区」分类源：23 个应用，由清单自动生成",
+  "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "sourceIcon": "https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "sourceicon": "https://raw.githubusercontent.com/yangsc6/link-index-dist/refs/heads/main/assets/source-icon-2.png",
+  "tintColor": "#3580F0",
+  "website": "https://github.com/yangsc6/link-index-dist",
+  "version": "1.0",
+  "apps": [
+    {
+      "name": "X (NeoFreeBird)",
+      "bundleIdentifier": "com.atebits.Tweetie2",
+      "developerName": "NeoFreeBird · 开源增强版",
+      "subtitle": "X 12.53 + NeoFreeBird 7.5.0（BHTwitter 分支）",
+      "localizedDescription": "X（原推特）12.53 客户端，已注入开源增强插件 NeoFreeBird 7.5.0（BHTwitter 的活跃继任分支）。\n\n主要改动：去掉时间线、推文详情和搜索里的广告位与推广推文，恢复旧版蓝鸟图标风格，还原 Twitter 时代的界面与配色；视频/图片可直接下载保存到相册（含私密账号可见的内容），图片加载最高画质；推文可一键“存成图片”分享；发推前二次确认、点赞/关注二次确认，避免误触；支持撤销发送、语音推文、DM 语音消息与新版 DM 搜索界面；自定义底部标签栏、主题配色、字体、应用图标（含复古蓝鸟图标）、隐藏 Spaces 栏与话题推荐、关闭左右手（RTL）适配；可一键复制他人主页信息（昵称、简介、ID）、翻译简介文字；自带 FLEX 调试工具便于排查。\n\n设置入口：在主信息流顶部长时间按住头像/图标即可打开 NeoFreeBird 设置面板，全部开关在裡面，可逐项关闭。\n\n注意：X 官方已上线客户端证明（attestation）校验，第三方修改版存在登录困难、发推失败、被风控限制的可能，这是上游无法绕过的问题；建议用小号先测试，主力账号谨慎使用。最低系统要求 iOS 15.4。\n\n来源：github.com/NeoFreeBird/app（开源，作者直接发布的未签名安装包）。",
+      "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/com.atebits.Tweetie2.png?v=73ff6767",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "12.53",
+          "date": "2026-12-17T18:56:00Z",
+          "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
+          "size": 280271774,
+          "localizedDescription": "2026-12-17 构建：X 更新至 12.53，NeoFreeBird 7.5.0。上游标明修复了此前的登录与发推问题，若你装过旧版本请删除后重新安装。",
+          "minOSVersion": "15.4"
+        }
+      ],
+      "version": "12.53",
+      "versionDate": "2026-12-17T18:56:00Z",
+      "size": 280271774,
+      "downloadURL": "https://github.com/NeoFreeBird/app/releases/download/v7.5.0/NeoFreeBird-sideloaded-X_7.5.0_12.53.ipa",
+      "versionDescription": "2026-12-17 构建：X 更新至 12.53，NeoFreeBird 7.5.0（含登录/发推修复）",
+      "beta": false,
+      "permissions": [
+        {
+          "type": "camera",
+          "usageDescription": "Capture and post photos and videos from X."
+        },
+        {
+          "type": "microphone",
+          "usageDescription": "Capture and post videos with sound from X."
+        },
+        {
+          "type": "location",
+          "usageDescription": "Enjoy the X experience tailored to your location."
+        },
+        {
+          "type": "contacts",
+          "usageDescription": "We will securely upload your contacts to our servers to help you connect with friends and suggest users to follow on X."
+        },
+        {
+          "type": "photos",
+          "usageDescription": "Allow access to share photos from your camera roll."
+        },
+        {
+          "type": "speech-recognition",
+          "usageDescription": "Going forward, whenever you choose to share captions on this device, Apple will provide the service. Doing so helps make sure people of all hearing abilities can access your content."
+        },
+        {
+          "type": "calendars",
+          "usageDescription": "Add events to your calendar from X."
+        },
+        {
+          "type": "faceid",
+          "usageDescription": "Use FaceID to authenticate on X."
+        },
+        {
+          "type": "background-fetch",
+          "usageDescription": "后台获取内容"
+        }
+      ],
+      "screenshots": [
+        "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/timeline/timeline1.png",
+        "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/timeline/timeline3.png",
+        "https://raw.githubusercontent.com/NeoFreeBird/app/v7/resources/timeline/timeline4.png"
+      ],
+      "category": "social"
+    },
+    {
+      "name": "AyuGram",
+      "bundleIdentifier": "org.ayugram.ios",
+      "developerName": "mapix3",
+      "subtitle": "Unofficial open-source AyuGram iOS client: ghost mode, saved message history, ap",
+      "localizedDescription": "AyuGram（mapix3/AyuGram-iOS）：Unofficial open-source AyuGram iOS client: ghost mode, saved message history, appearance tweaks.          НЕ официальный open-source AyuGram для iOS — клиент Telegram на базе Swiftgram: режим призрака, история сообщений. Support: https/t.me/distressedx2x",
+      "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/org.ayugram.ios.png?v=6e2715e4",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-26T13:19:21Z",
+          "downloadURL": "https://github.com/mapix3/AyuGram-iOS/releases/download/build-230301/AyuGram-custom-230301.ipa",
+          "size": 119875139,
+          "localizedDescription": "Unsigned IPAs; re-sign them with your installer. Published to users with the Publish update workflow.",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "13.5",
+      "versionDate": "2026-12-26T13:19:21Z",
+      "size": 119875139,
+      "downloadURL": "https://github.com/mapix3/AyuGram-iOS/releases/download/build-230301/AyuGram-custom-230301.ipa",
+      "versionDescription": "Unsigned IPAs; re-sign them with your installer. Published to users with the Publish update workflow.",
+      "beta": false,
+      "permissions": [
+        {
+          "type": "camera",
+          "usageDescription": "We need this so that you can take and share photos and videos."
+        },
+        {
+          "type": "microphone",
+          "usageDescription": "We need this so that you can record and share voice messages and videos with sound."
+        },
+        {
+          "type": "location",
+          "usageDescription": "When you send your location to your friends, Swiftgram needs access to show them a map."
+        },
+        {
+          "type": "contacts",
+          "usageDescription": "Swiftgram stores your contacts heavily encrypted in the Telegram cloud to let you connect with your friends across all your devices."
+        },
+        {
+          "type": "photos",
+          "usageDescription": "We need this so that you can share photos and videos from your photo library."
+        },
+        {
+          "type": "music",
+          "usageDescription": "AyuGram shows the song playing in the Music app in its player, with lyrics and controls."
+        },
+        {
+          "type": "speech-recognition",
+          "usageDescription": "We need this to transcribe audio messages on your request."
+        },
+        {
+          "type": "faceid",
+          "usageDescription": "You can use Face ID to unlock the app."
+        },
+        {
+          "type": "siri",
+          "usageDescription": "You can use Siri to send messages."
+        },
+        {
+          "type": "motion",
+          "usageDescription": "When you send your location to your friends, Swiftgram needs access to show them a map."
+        },
+        {
+          "type": "background-fetch",
+          "usageDescription": "后台获取内容"
+        }
+      ],
+      "category": "social"
+    },
+    {
+      "name": "Reza",
+      "bundleIdentifier": "app.swiftgram.ios",
+      "developerName": "RegramDev",
+      "subtitle": "Telegram-iOS",
+      "localizedDescription": "Reza（RegramDev/Regram-ios）：Telegram-iOS",
+      "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/app.swiftgram.ios.png?v=e7e11416",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-30T10:00:49Z",
+          "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+          "size": 133481943,
+          "localizedDescription": "## 更新内容\n\n### 问题修复与变更说明\n\n- **回退 #73 聊天列表搜索返回自动退出改动（#76）**：\n  - 完整回退 b34675 中针对 #73 引入的提交 `0e0485d8d9`（将 `ChatListV2Screen`、`ChatListV2ScreenSearch`、`ChatListController`、`ChatListControllerNode`、`SearchDisplayController` 与 `SearchBarNode` 恢复至 `fe8847963f` 状态，并移除对应的离线回归脚本 `Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py` 及其在 `build-system/check-reza-features.py` 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（`rgResolvedSelectedChatListFilterId`）与 b34675 其余全部功能。\n\n## 从旧版升级\n\n- `b34675` / `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34676.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34676.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 `1a5da62717` / 代码回退 `ff7c21f9fa`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（89/89）、`run-folder-tags-checks.py`（114/114）、`check-reza-branding.py`、`ICUImportCheck.py`、`JSCImportCheck.py release_arm64`、`build-system/ci/test_*.py`（25/25）、`build-system/Make/tests`（83/83）及 `package.py` 全量校验通过。\n- 主应用和 6 个扩展已独立解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，`TeamIdentifier=not set`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34675` 逐项一致。\n- **未验证范围**：本版本**尚未在真实 iOS 设备上执行真机实测验收**（侧载安装、实际启动运行、回退 #73 后的聊天列表搜索行为及交互 UI 流程均未经真机验证）。\n- 源码提交：`e56f01693d`（PR #77，Closes #76）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34676.ipa` | 133481943 | `89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786` |\n",
+          "minOSVersion": "15.0"
+        }
+      ],
+      "version": "13.5",
+      "versionDate": "2026-12-30T10:00:49Z",
+      "size": 133481943,
+      "downloadURL": "https://github.com/RegramDev/Regram-ios/releases/download/v13.5-b34676/Reza-13.5-b34676.ipa",
+      "versionDescription": "## 更新内容\n\n### 问题修复与变更说明\n\n- **回退 #73 聊天列表搜索返回自动退出改动（#76）**：\n  - 完整回退 b34675 中针对 #73 引入的提交 `0e0485d8d9`（将 `ChatListV2Screen`、`ChatListV2ScreenSearch`、`ChatListController`、`ChatListControllerNode`、`SearchDisplayController` 与 `SearchBarNode` 恢复至 `fe8847963f` 状态，并移除对应的离线回归脚本 `Reza/RGSimpleSettings/Tests/run-search-return-dismiss-checks.py` 及其在 `build-system/check-reza-features.py` 中的挂载项）。\n  - 完整保留 #74「全部对话」重排后点击跳回首个自定义分组修复（`rgResolvedSelectedChatListFilterId`）与 b34675 其余全部功能。\n\n## 从旧版升级\n\n- `b34675` / `b34674` / `b34673` / `b34672` / `b34671` / `b34670` / `b34669` / `b34668` / `b34667` / `b34666` 可通过「设置 → Reza Pro → 管理与工具 → Reza 更新」直接检查并升级，或添加 AltStore / SideStore 源 `https://reza.vki.im/source.json` 自动追踪更新；也可下载下方 `Reza-13.5-b34676.ipa`，沿用原安装方式覆盖安装。\n- `b34665` 及更早版本请下载下方 `Reza-13.5-b34676.ipa`，沿用原安装身份（证书签名或 TrollStore）直接覆盖安装。\n\n## 构建与验证\n\n- Xcode 27.3（`27C47`）+ Bazel 9.2.0 已完成 `//Telegram:Reza` 的 `arm64` Release 构建（15,157 actions，含 13 份匹配 dSYM，构建源码 `1a5da62717` / 代码回退 `ff7c21f9fa`）；`RGAdFilterTests`（93/93）、`check-reza-features.py`（89/89）、`run-folder-tags-checks.py`（114/114）、`check-reza-branding.py`、`ICUImportCheck.py`、`JSCImportCheck.py release_arm64`、`build-system/ci/test_*.py`（25/25）、`build-system/Make/tests`（83/83）及 `package.py` 全量校验通过。\n- 主应用和 6 个扩展已独立解包校验：`codesign --verify --deep --strict` 通过，`Signature=adhoc`，`TeamIdentifier=not set`，0 个描述文件；Bundle ID、App Group、URL Schemes、全部 entitlements、28 套明暗图标（`Assets.car`）与三语词条与 `b34675` 逐项一致。\n- **未验证范围**：本版本**尚未在真实 iOS 设备上执行真机实测验收**（侧载安装、实际启动运行、回退 #73 后的聊天列表搜索行为及交互 UI 流程均未经真机验证）。\n- 源码提交：`e56f01693d`（PR #77，Closes #76）。\n\n| 文件 | 大小（字节） | SHA-256 |\n| --- | --- | --- |\n| `Reza-13.5-b34676.ipa` | 133481943 | `89881109d2e087431a6f3172321cd5c656585e496f9078ad77fb5530bc397786` |\n",
+      "beta": false,
+      "permissions": [
+        {
+          "type": "camera",
+          "usageDescription": "We need this so that you can take and share photos and videos."
+        },
+        {
+          "type": "microphone",
+          "usageDescription": "We need this so that you can record and share voice messages and videos with sound."
+        },
+        {
+          "type": "location",
+          "usageDescription": "When you send your location to your friends, Reza needs access to show them a map."
+        },
+        {
+          "type": "contacts",
+          "usageDescription": "Reza stores your contacts heavily encrypted in the Telegram cloud to let you connect with your friends across all your devices."
+        },
+        {
+          "type": "photos",
+          "usageDescription": "We need this so that you can share photos and videos from your photo library."
+        },
+        {
+          "type": "speech-recognition",
+          "usageDescription": "We need this to transcribe audio messages on your request."
+        },
+        {
+          "type": "faceid",
+          "usageDescription": "You can use Face ID to unlock the app."
+        },
+        {
+          "type": "siri",
+          "usageDescription": "You can use Siri to send messages."
+        },
+        {
+          "type": "motion",
+          "usageDescription": "When you send your location to your friends, Reza needs access to show them a map."
+        },
+        {
+          "type": "background-fetch",
+          "usageDescription": "后台获取内容"
+        }
+      ],
+      "category": "social"
+    },
+    {
+      "name": "S001",
+      "bundleIdentifier": "app.asxw.s001.ios",
+      "developerName": "AsrielXuwu",
+      "subtitle": "原生SwiftUI iOS端最好的酷安第三方客户端没有之一",
+      "localizedDescription": "S001（AsrielXuwu/swift-c001apk）：原生SwiftUI iOS端最好的酷安第三方客户端没有之一",
+      "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/app.asxw.s001.ios.png?v=8a98e9de",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "3.0.0",
+          "date": "2026-12-22T02:08:57Z",
+          "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
+          "size": 11329022,
+          "localizedDescription": "## Swift C001APK（S001）v3.0.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v3.0.0`\n- **Commit**：`821b06f` — v3.0.0 - 现已可发布几乎所有类型的动态 - 话题/数码设备/应用/看看号等详情页可直接发布动态 - 调整分类滚轮/提示线的触控范围，增加分类滚轮/提示线默认收起不自动展开的选项，可调节提示线上下高度 - 优化发布动态按钮，新增收起/展开键盘按钮 - 优化动态中可跳转内容触发范围 - 修复应用详情页评论不加载的问题 - 优化发动态/评论/转发等弹窗中按钮的强调色\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v3.0.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.5.2...v3.0.0",
+          "minOSVersion": "26.1"
+        }
+      ],
+      "version": "3.0.0",
+      "versionDate": "2026-12-22T02:08:57Z",
+      "size": 11329022,
+      "downloadURL": "https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa",
+      "versionDescription": "## Swift C001APK（S001）v3.0.0\n\n> **iOS 端最好的酷安第三方客户端，没有之一**\n\n### 🏷️ 版本与提交信息\n- **Tag 版本**：`v3.0.0`\n- **Commit**：`821b06f` — v3.0.0 - 现已可发布几乎所有类型的动态 - 话题/数码设备/应用/看看号等详情页可直接发布动态 - 调整分类滚轮/提示线的触控范围，增加分类滚轮/提示线默认收起不自动展开的选项，可调节提示线上下高度 - 优化发布动态按钮，新增收起/展开键盘按钮 - 优化动态中可跳转内容触发范围 - 修复应用详情页评论不加载的问题 - 优化发动态/评论/转发等弹窗中按钮的强调色\n\n\n### 📦 安装包下载与加速镜像\n- **直接下载（指定版本）**：[`Swift-C001APK-v3.0.0-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-v3.0.0-unsigned.ipa)\n- **直接下载（固定文件名）**：[`Swift-C001APK-unsigned.ipa`](https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa)\n- **🚀 GitHub 代理加速下载（ghproxy）**：[`Swift-C001APK-unsigned.ipa`](https://gh-proxy.org/https://github.com/AsrielXuwu/swift-c001apk/releases/download/v3.0.0/Swift-C001APK-unsigned.ipa)\n\n### 🔧 安装方式\n- **AltStore / SideStore / Sideloadly / 轻松签（ESign）**：导入 `.ipa` 并使用个人 Apple ID 或企业证书签名安装。\n- **导入[自定义源](https://gh-proxy.org/https://raw.githubusercontent.com/AsrielXuwu/swift-c001apk/main/apps.json)**\n\n\n**Full Changelog**: https://github.com/AsrielXuwu/swift-c001apk/compare/v2.5.2...v3.0.0",
+      "beta": false,
+      "permissions": [
+        {
+          "type": "location",
+          "usageDescription": "用于在发布二手闲置动态时获取当前所在城市与交易位置。"
+        },
+        {
+          "type": "photos",
+          "usageDescription": "用于选择图片发布动态、回复或发送私信。"
+        }
+      ],
+      "category": "social"
+    },
+    {
+      "name": "TiebaPure",
+      "bundleIdentifier": "dev.infinityf4p.tiebapure",
+      "developerName": "infinityf4p",
+      "subtitle": "原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
+      "localizedDescription": "TiebaPure（infinityf4p/TiebaPure-iOS）：原生 SwiftUI 构建的非官方贴吧 iOS 客户端，支持浏览、搜索、收藏、媒体查看与本地阅读记录。",
+      "iconURL": "https://raw.githubusercontent.com/yangsc6/link-index-dist/main/icons/dev.infinityf4p.tiebapure.png?v=15117cc5",
+      "tintColor": "#3580F0",
+      "versions": [
+        {
+          "version": "1.5.2",
+          "date": "2027-01-01T15:01:21Z",
+          "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+          "size": 9727719,
+          "localizedDescription": "## 我的回帖和草稿\n\n- 在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。\n- 删除回帖前会显示内容供你确认。如果贴吧没有明确返回结果，先刷新列表核对，避免重复删除。切换账号后，原来的删除操作会失效。\n- 「我的草稿」列出当前账号在这台设备上保存的草稿。点一条草稿就能回到对应的吧或帖子。重新保存后，旧的删除确认不会删掉新内容。\n\n## 阅读和编辑\n\n- 在 iPhone 12 mini 上使用标准字号时，回复筛选和排序现在能排在同一行。字号较大时会按可用空间分行。滑动楼中楼时，头像和昵称保持正常显示。\n- 改善他人主页的加载。资料缺失时，应用会用头像标识重试并核对作者身份。仍然读不到完整资料时，可以查看对方公开的帖子并重试。隐藏的帖子仍然不可见。\n- 修复快速编辑标题或正文时偶尔漏字的问题。刷新推荐列表后不再混入旧列表的尾部，翻页遇到重复内容会继续查找新帖。\n- 改善关注吧头像的显示，统一登录和获取操作凭据的请求。\n\n感谢 [IamNewHands](https://github.com/IamNewHands) 提交的 [#102](https://github.com/infinityf4p/TiebaPure-iOS/pull/102) 和 [#103](https://github.com/infinityf4p/TiebaPure-iOS/pull/103)，也感谢 [#104](https://github.com/infinityf4p/TiebaPure-iOS/issues/104) 和 [#105](https://github.com/infinityf4p/TiebaPure-iOS/issues/105) 的反馈。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.2-unsigned.ipa** 后需自行签名。构建号 66，使用 Xcode 27.3 构建。\n\n发帖、回帖和删除等操作使用非官方接口，可能存在账号风险。此次线上验证仅涉及读取，写操作使用离线测试数据。\n\nSHA-256 为 `3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2`。\n\n[全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.1...v1.5.2)\n",
+          "minOSVersion": "16.4"
+        }
+      ],
+      "version": "1.5.2",
+      "versionDate": "2027-01-01T15:01:21Z",
+      "size": 9727719,
+      "downloadURL": "https://github.com/infinityf4p/TiebaPure-iOS/releases/download/v1.5.2/TiebaPure-v1.5.2-unsigned.ipa",
+      "versionDescription": "## 我的回帖和草稿\n\n- 在「我的 → 我的回帖」点一条回复，可以回到原帖并定位到那一楼。回复在楼中楼里时，应用会打开父楼层，继续查找目标回复。翻页失败可以原地重试。\n- 删除回帖前会显示内容供你确认。如果贴吧没有明确返回结果，先刷新列表核对，避免重复删除。切换账号后，原来的删除操作会失效。\n- 「我的草稿」列出当前账号在这台设备上保存的草稿。点一条草稿就能回到对应的吧或帖子。重新保存后，旧的删除确认不会删掉新内容。\n\n## 阅读和编辑\n\n- 在 iPhone 12 mini 上使用标准字号时，回复筛选和排序现在能排在同一行。字号较大时会按可用空间分行。滑动楼中楼时，头像和昵称保持正常显示。\n- 改善他人主页的加载。资料缺失时，应用会用头像标识重试并核对作者身份。仍然读不到完整资料时，可以查看对方公开的帖子并重试。隐藏的帖子仍然不可见。\n- 修复快速编辑标题或正文时偶尔漏字的问题。刷新推荐列表后不再混入旧列表的尾部，翻页遇到重复内容会继续查找新帖。\n- 改善关注吧头像的显示，统一登录和获取操作凭据的请求。\n\n感谢 [IamNewHands](https://github.com/IamNewHands) 提交的 [#102](https://github.com/infinityf4p/TiebaPure-iOS/pull/102) 和 [#103](https://github.com/infinityf4p/TiebaPure-iOS/pull/103)，也感谢 [#104](https://github.com/infinityf4p/TiebaPure-iOS/issues/104) 和 [#105](https://github.com/infinityf4p/TiebaPure-iOS/issues/105) 的反馈。\n\n## 安装与校验\n\n适用于 iOS 16.4 及以上系统。下载 **TiebaPure-v1.5.2-unsigned.ipa** 后需自行签名。构建号 66，使用 Xcode 27.3 构建。\n\n发帖、回帖和删除等操作使用非官方接口，可能存在账号风险。此次线上验证仅涉及读取，写操作使用离线测试数据。\n\nSHA-256 为 `3cfb24663d7549d5cdf85ba423e2c09dad4e0e1af0a1d6de93c5844a42c32db2`。\n\n[全部代码变更](https://github.com/infinityf4p/TiebaPure-iOS/compare/v1.5.1...v1.5.2)\n",
+      "beta": false,
+      "permissions": [
+        {
+          "type": "photos",
+          "usageDescription": "用于将您选择的贴吧原图保存到系统照片。"
+        }
+      ],
+      "category": "social"
+    },
+    {
+      "name": "ZhihuMinusMinus",
+      "bundleIdentifier": "com.huamurui.ZhihuMinusMinus",
+      "developerName": "huamurui",
+      "subtitle": "轻量、纯净的第三方知乎客户端",
+      "localizedDescription": "基于 React Native (Expo) 构建的轻量级第三方知乎客户端，无广告，支持多账号切换、游客模式、全局主题色自定义与深色模式，可查看热榜、推荐、回答、文章、想法与评论区，并支持从 GitHub Releases 自动更新。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/ZhihuMinusMinus/icon.webp",
+      "tintColor": "#0084FF",
+      "category": "social",
+      "version": "0.10.3",
+      "versionDate": "2026-12-16T15:01:43Z",
+      "versionDescription": "✨ 新增\r\n\r\n- 设置中新增「知乎网页版」，支持在应用内浏览知乎，并拦截外部应用跳转。\r\n\r\n🔧 优化与修复\r\n\r\n- 优化 iOS 底部导航栏交互，回滚时自动展开，避免横向翻页误触发。\r\n- 补充 iOS 点击首页标签刷新时的触感反馈。\r\n- 优化回答预览加载失败时的错误提示，方便排查代理及去广告规则导致的问题。\r\n- 修复话题「精华」和「等待回答」列表加载异常。\r\n- 修复 Android 打开知乎网页版时可能出现的闪退。\r\n- 更新部分依赖及 README，补充更多界面截图。\r\n- 正文图片加载失败后自动重试一次，仍然失败时可点击占位图重新加载。\r\n\r\n❤️ 感谢贡献\r\n\r\n感谢 @hhh2210、@NobetaSena 的贡献！\r\n\r\n完整更新记录：v0.10.2...v0.10.3\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.2...v0.10.3",
+      "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+      "size": 15361147,
+      "versions": [
+        {
+          "version": "0.10.3",
+          "date": "2026-12-16T15:01:43Z",
+          "downloadURL": "https://github.com/huamurui/zhihu-minus-minus/releases/download/v0.10.3/zhihu-minus-minus-v0.10.3-unsigned.ipa",
+          "size": 15361147,
+          "localizedDescription": "✨ 新增\r\n\r\n- 设置中新增「知乎网页版」，支持在应用内浏览知乎，并拦截外部应用跳转。\r\n\r\n🔧 优化与修复\r\n\r\n- 优化 iOS 底部导航栏交互，回滚时自动展开，避免横向翻页误触发。\r\n- 补充 iOS 点击首页标签刷新时的触感反馈。\r\n- 优化回答预览加载失败时的错误提示，方便排查代理及去广告规则导致的问题。\r\n- 修复话题「精华」和「等待回答」列表加载异常。\r\n- 修复 Android 打开知乎网页版时可能出现的闪退。\r\n- 更新部分依赖及 README，补充更多界面截图。\r\n- 正文图片加载失败后自动重试一次，仍然失败时可点击占位图重新加载。\r\n\r\n❤️ 感谢贡献\r\n\r\n感谢 @hhh2210、@NobetaSena 的贡献！\r\n\r\n完整更新记录：v0.10.2...v0.10.3\r\n\r\n\r\n**Full Changelog**: https://github.com/huamurui/zhihu-minus-minus/compare/v0.10.2...v0.10.3"
+        }
+      ]
+    },
+    {
+      "name": "Instagram (RyukGram)",
+      "bundleIdentifier": "com.burbn.instagram",
+      "developerName": "Ryuk · RyukSign 官方打包",
+      "subtitle": "Instagram 460.0.0 + RyukGram 2.2.0（RyukSign 插件版）",
+      "localizedDescription": "本条目是 RyukSign 官方打包的 RyukGram 2.2.0：真 Instagram 460.0.0 注入 RyukGram 插件，包体约 417 MB（含插件），源自 source.ryuksign.com/plugins。不是 App Store 官方版，装前先备份账号（第三方客户端有封号风险）。\n\n【追踪与隐私】关注请求追踪、已读回执、快拍浏览者分析、已删消息记录、设备 ID 遮蔽；全部在设备本地运行。\n\n【媒体】下载照片 / 视频 / Reels / 快拍；批量保存到自己建的相册（一人一个相册、文件名可自定义）；上传走最大画质。\n\n【界面】自定义聊天主题；可配置标签栏（观看记录、点赞、聊天导出等都能做成标签或主页快捷方式）；居中聊天头部、经典导航；本机跑不了的设置项会灰掉并写明原因。\n\n【信息流与过滤】按关键词 / 账号 / AI 帖 / 广告过滤；网格视图；隐藏推荐、快拍栏与 Reels 栏；关掉视频自动播放和后台刷新。\n\n【聊天】无上限导出聊天（可跳到指定日期、重启后继续）；未发送消息标记；锁定的聊天不在列表显示预览；连发多条消息自动分组；聊天里的语音与查看一次消息也能防止刷屏。\n\n【2.2.0 修了什么】Instagram 460 兼容性、iOS 15 上上传与启动的崩溃、搜索 / 音乐搜索 / Reels 菜单的偶发崩溃、大聊天导出卡死、双份 RyukGram 不再同时运行。已知问题：部分区域被静音的歌可能保持无声，Instagram 446 之后取消关注缺少确认弹窗。",
+      "iconURL": "https://raw.githubusercontent.com/driftywinds/driftywinds.github.io/refs/heads/master/AltStore/assets/Instagram_logo_2022.svg.png",
+      "tintColor": "#3580F0",
+      "category": "social",
+      "version": "460.0.0",
+      "versionDate": "2027-01-01T00:00:00Z",
+      "versionDescription": "2026-12-24 构建：Instagram 460.0.0 + RyukGram 2.2.0（RyukSign 官方插件版）",
+      "downloadURL": "https://source.ryuksign.com/ipas/b38c1b81c72d9506930b.ipa",
+      "size": 396477226,
+      "versions": [
+        {
+          "version": "460.0.0",
+          "date": "2027-01-01T00:00:00Z",
+          "downloadURL": "https://source.ryuksign.com/ipas/b38c1b81c72d9506930b.ipa",
+          "size": 396477226,
+          "localizedDescription": "2026-12-24 构建：Instagram 460.0.0 + RyukGram 2.1.0（基于 SCInsta）"
+        },
+        {
+          "version": "459.1.0",
+          "date": "2026-12-20T00:00:00Z",
+          "downloadURL": "https://source.ryuksign.com/ipas/ad75bd28fd9888a8219e.ipa",
+          "size": 411191619,
+          "localizedDescription": "# [release] RyukGram v2.1.0\n\n### 🆕 New features\n\n#### Interface & theme\n\n- Story ring colors for unseen, close friends and seen rings, solid or gradient, plus colors for single profiles\n- Paper chat theme, a white monochrome look that pairs with Pitch for day and night\n- Chat themes open from the Theme page too\n\n#### Notifications\n\n- Spam protection: a burst of messages alerts once and folds into one notification, with your own limit and window, per chat too\n- Notifications for another signed-in account show which account got them\n- Sender profile picture can be turned on or off per chat\n- Hold the progress bubble to cancel one task or all, and tap it to open the task's screen\n- ZIPs, exports, imports, conversions, HD upgrades, story splits and follow request runs can be cancelled\n- Other progress can use its own pill or bubble style, apart from media downloads\n\n#### Settings & shortcuts\n\n- Greyed out settings say which setting they need, or which one already covers them\n\n#### Feed & filters\n\n- Watch again in feed replays the reel in place instead of opening Reels\n- Muted songs: mute a song from a reel, post, story or audio page menu, and everything using it plays silent\n- Hide GIF and photo comments, or both, with no gaps left behind\n- Sort comments with Instagram's own menu, remembered across posts\n- Hide the comment box under comments\n- No Instagram prompts in Declutter hides feed cards like \"Your device needs a security update\"\n- Hide story rings in followers, following, likes, search, activity and comment lists\n\n#### Reels & player\n\n- Hide friend activity removes Liked by, Followed by and Reposted by under reels\n- Long videos get volume and brightness sliders and PiP in the Playback panel\n- Playback panel opacity, so the video shows through\n- Series action button on the series page too, next to Watch this series\n\n#### Stories\n\n- Hide the reply box on other people's stories\n\n#### Messages\n\n- Export chat from the + menu: any range, as a chat page, PDF, text, JSON or CSV, with media and each person's details\n- Export chat can save only the media, copy it to the Gallery or Photos, leave people out and keep going in the background\n- Exported chats page in Messages settings: preview with search, save as another format, view or save media\n- Deleted messages log keeps drawings and stickers someone removes from a message, with the image\n- Chat lists for notifications, themes, hidden, locked, typing and excluded chats can add group chats by name\n\n#### Profiles & people\n\n- Search a profile's posts or tagged posts by caption, people, #hashtag or @name, with views, likes, shares and audio\n- Hold a search result in any chat or people picker to view the profile\n- Story likes in Spoofing, shown as hearts on your viewers\n\n#### Profile analyzer & follow requests\n\n- Sort, filter and group every account list by type, verification, privacy and category, several filters at once\n\n#### Gallery & editors\n\n- Make GIF from any video, with trim, crop and speed\n- Share as ZIP for selections, folders and user folders, with one folder per user\n- Select folders and user folders too, and Select All takes everything on the page\n- Folders show as cards with their name and size under the cover\n- Confirm sharing and saving: never, from 20 files or always\n\n#### Security & privacy\n\n- Device model: report another iPhone, iOS version and resolution, from a list or your own\n- Device ID reset also clears Instagram's trust token, secure device ID, reinstall markers and iCloud copies\n- Device ID shows live whether masking is on and what's active, with a simpler menu on the login screen\n\n#### Advanced & feature flags\n\n- Google Drive backups: connect your account, back up, restore and pick it as an automatic backup destination\n- Automatic backups save to this iPhone, Google Drive or both, cleaned up by count, age or size\n- Export and Import ask Files or Google Drive when Drive is connected\n- Readable ZIP export with your media and data as normal files\n- Back up now asks what to include, and the content picker shows what each item holds and its size\n- Backup, upload and download show live progress and can be cancelled\n- Option to leave the RyukGram version out of backup file names\n- Feature lab presets: Hold for 2x on feed videos, Reels save button, Following and For you tabs, Explore shortcuts and more\n- Every MobileConfig config and field in Instagram 459 is named, with the new ones marked\n\n### 🛠 Fixes\n\n#### Instagram compatibility\n\n- Works on Instagram 459\n- Stop video autoplay, Reels auto-scroll lock, Bypass DM character limit and Disable background refresh work again\n- Typing alerts, Following feed, DM video saving and the Fixed or Hide on scroll tab bar work again\n- Launch tab lets go when you tap newer tabs like Camera or Friends\n- Like confirmation covers likes on comment previews under feed posts\n- Keep my place holds your spot on the newer home feed layout\n- Story super likes preset works again\n- Mark seen, Hide call, Hide Blend, Hide Label and call confirmations work in Instagram's new centered chat header\n- With one call type hidden, the call button in the centered chat header starts the other\n- View cover works in Instagram's new highlight menu\n- iOS 15: professional dashboard and other newer screens no longer crash\n- iOS 15: no more crashes from newer date, regex and thumbnail calls\n\n#### Messages\n\n- DM peek works again on accounts Instagram stopped offering previews to\n- Images and stickers in the DM drawing tool send again, sized and placed like your drawing\n- Drawings and stickers no longer vanish when dropped next to a kept unsent message\n- Scheduled messages no longer show up as unsent the moment they go out\n- Unsent messages get marked again on accounts with many past unsends\n- One unsent alert per message, none for removed reactions or messages that never reached this device\n- Deleted messages log no longer adds replayable or keep-in-chat media, and logs real view-once media again\n- Deleted messages log keeps story replies and swipe replies with what they answered\n- View-once open alerts track view-once and replayable media instead of keep-in-chat\n- Activity alerts name the person instead of \"Someone\" when their chat wasn't loaded yet\n- Activity status dot no longer flips back after a quick tap or reopening the inbox\n- Silence incoming calls no longer blocks joining a call from the chat or inbox\n- Group chat notifications show the group picture and name, even on a slow connection\n- Notification sender pictures update as soon as someone changes theirs\n- Media caught while Instagram is closed is logged for every account in a group\n- Show in chat stops loading when the message or chat is gone\n- Profile button no longer shows in chat details and other screens that aren't a profile\n- Emoji game score can go past 999,999 (tappedspeeds)\n\n#### Stories & Instants\n\n- Story downloads no longer say No media on some stories\n- Recent stories also hides the recent stories button in the story viewer\n- Only close friends stories hides the others before their stories load\n- Hide watched stories works with seen receipts off, by turning on Keep stories visually seen locally\n- Story cards stay hidden when Instagram loads a batch that has only cards\n- Turn off Instants works without Feature lab turned on\n\n#### Profiles & filters\n\n- Hidden words and accounts apply to posts and reels opened from a chat again, unless Leave DMs alone is on\n- Spoofing and Profile Analyzer show each account's own profile picture after switching accounts\n- Profile Analyzer opens lists and goes back without lag on big accounts\n- Profile Analyzer explains a follower count change when no account in your list changed\n- Declutter counts each hidden item once, and now counts suggested users, grid feed ads and highlights too\n- Grid feed no longer leaves a second stories tray behind when switching back to the normal feed\n\n#### Interface & stability\n\n- Fixed a crash when reading video details on some posts and reposts\n- Reels date updates as you scroll and no longer crashes the app\n- Alerts closed without tapping a button no longer leave the app unresponsive\n- Open links in external browser keeps Instagram's own links in the app\n- Action buttons no longer grow and slide over the other post buttons after a tap\n- Action button menus open out of the button again with the iOS 26 glass morph\n- Media zoom no longer blocks Instagram's hold gestures on feed videos while it's off\n- Reels swipe to profile no longer stalls the back swipe\n- Swipe actions in RyukGram lists no longer snap shut when new activity arrives\n- Light & dark theme schedule switches the moment the phone changes appearance\n- Day & night slots can stay on Default, and picking a look saves to the current slot\n- Light, dark and system are greyed out while a color sets the look\n- Reset to defaults also clears Day & night, keeping a replaced look in your presets\n- Open chats keep the right message bar colors after switching between light and dark\n- Chat header stays readable with a dark chat theme in light mode, or a light one in dark mode\n- New message screen in DMs follows the theme\n- Stories tray no longer shows see-through over posts with gradient themes\n- Gradient themes no longer paint a box behind the location button on the friends map\n- Gallery folder covers no longer show a half dark overlay or white seams\n- Gallery Select All in user folders includes their files, and big shares open again\n- Encryption off saves Gallery files under their real names\n- Keyboard no longer flickers while typing on the login screen\n- Downloads notification settings preview a download instead of a toast\n- Notes Background, Text and Emoji buttons stay on one line on smaller iPhones\n- Settings fill the whole screen on unfolded foldables, and a custom tab bar color fills the side rail\n- iPad: the app no longer snaps back to portrait while a RyukGram screen is open\n- RyukGram popups, menus and pickers no longer turn Instagram sideways with rotation lock off\n- Setup check no longer lists the bundled FLEX as another tweak\n- Unsupported version notice points to the RyukSign store or the official Telegram channel\n\n### ⚠️ Known issues\n\n- Region-muted songs may stay silent where Instagram serves the video without audio\n- Unfollow confirmation is missing on profiles in Instagram 446 and later"
+        },
+        {
+          "version": "458.0.0",
+          "date": "2026-12-11T00:00:00Z",
+          "downloadURL": "https://source.ryuksign.com/ipas/c5cc089f54b8d7edb56f.ipa",
+          "size": 407796554,
+          "localizedDescription": "# [release] RyukGram v2.0.0\n\n### 🆕 New features\n\n#### Interface & theme\n\n- Theme colors for the whole app and each tab can be gradients, starting below the header or from the top\n- Named color themes you can put on the whole app, any tab or any profile without touching the rest\n- Presets save your whole look, fonts, chat theme and app icon included, and you pick which parts to save, share or apply\n- Day & night switches between two presets at set times or with light and dark mode\n- Theme page with a live preview of Home, Explore, Messages, Activity and Profile and one-tap background colors\n- Date format per section, its own relative time, a 12 or 24-hour clock everywhere and a separate clock for message times\n- Floating download bubble you can drag anywhere, in five styles\n- Keep the bottom tab bar on an unfolded iPhone Duo, full or phone width\n- Pick the shape of Instagram's own toasts, pill or classic, on iOS 26\n- Hide Muse from your profile, the share sheet and chats\n- Photo picker can sort by date taken instead of date added\n- Ukrainian translation\n\n#### Notifications\n\n- Notification look editor: style, background, roundness, a timer along the toast edge, motion, pulse, vibration and sounds\n- Notifications stack, group repeats with a count, show one at a time or fold a burst into +N more\n- Each notification action can keep its own style, position and duration, with a test button to preview it\n- Notification history keeps 50 to 500 notifications, with a chart and a date filter\n- Profile pictures on DM notifications, even where Instagram leaves them out\n\n#### Settings & shortcuts\n\n- Home shortcut panel with your shortcuts as tiles, also on a tab hold: rearrange, add or remove, pick columns, names and size\n- Pin any switch, choice or settings page to the home shortcut\n- Open Saved and Activity from a tab hold or the home shortcut without adding them to the tab bar\n- Open RyukGram from a button in Instagram's Settings and activity or in the shake menu\n- Keep my place: come back to the same screen and feed post instead of Instagram sending you back to Home\n- Confirm actions can use an undo timer instead of an alert, a countdown toast for all actions or per action\n- Changes that need a restart can wait in a card at the top of settings, with undo for each one\n- Recent changes in Debug lists every setting you changed, with undo and a jump to it\n- Settings search understands other words, like download for save, and points at the row it found\n- Settings home grouped into Instagram, Privacy & control, Extras, Look & feel and App\n- Number choices like retention, intervals and budgets take a custom value, and dates get a picker\n- People lists add who you pick from recent DMs straight away\n- Insights screens open compact with Show more, and ••• > Insights picks the chart style per screen\n- Clear every NEW tag in one tap from Advanced\n- Warning on launch when your Instagram version doesn't match the build\n- Send feedback from About: share a report, open a prefilled GitHub issue or post in Telegram\n\n#### Action buttons\n\n- Button look is set per place, so every RyukGram button on stories, reels, chats and Instants matches, with the action button settable apart and a live preview\n- Choose what tap and hold do on every button\n- Rename actions and sections, change or reset their icons and add your own sections\n- Solid, Blurred or Glass look, for all buttons or each one\n- Actions that need a feature turned on show greyed out with a hint\n- Hide like this hides an account, hashtag, word, AI-labeled posts or older posts in one tap, with undo\n- Copy link for posts, reels, stories and highlights, Close Friends stories included\n- Feed action button can be reordered with the other post buttons\n- Series download button can use a custom icon\n\n#### Feed & filters\n\n- Filters page with shared or per-place rules for Feed, Reels, Stories and Explore: age, type, length, partnerships, ads, AI and more\n- Profiles get their own filters, hiding reels or any post type from their grids, and more posts load to fill the gap\n- Grid feed and Explore's tall reel tiles follow your filters, and filters leave DMs and the posts you open alone\n- Declutter: every hide switch in one place, with what each removed today and this week and one tap to hide every suggestion\n- Filters and Declutter show what they hid with a line or daily bar chart\n- Hidden words take several at once, comma separated\n- Story tray can hide watched stories and muted accounts, or show close friends only\n- Hide people from Explore search, recent searches and suggestions, with an optional lock\n- Accounts first in search: names come back as the account itself, not a keyword search\n- Hide the alert when a song can't play in your country\n- Hide the gift button beside the comment box\n\n#### Reels & player\n\n- Max media quality: feed, reels and stories always play the best video and load full-size photos, on any screen or network\n- Play unavailable audio: plays songs Instagram mutes in your region on posts and reels\n- Video sound: start videos with sound on, even on silent, or muted, until you tap a speaker\n- Silent shutter for photos taken in Instagram's camera\n- Reel action and playback buttons can move into Instagram's ≡ menu, all set up on one Reel buttons page\n- Playback panel redesigned: docked at the bottom, speed picker, volume and brightness, pick and arrange what it shows\n- Expand and PiP pick up reels and stories where Instagram was\n- Rotate button in the expanded viewer, and wide videos and photos can open in landscape\n- Seek buttons in the expanded player with your own step, plus a page for sound, looping, speed and hold speed\n- Hold the skip buttons in the audio and video player to change the skip time\n- Pick how long a reel hold takes before it pauses or opens the menu\n- Play a post's audio without downloading, and open videos in VLC, Infuse or nPlayer\n- Tagged people in the post and reel menus\n- Just watched pill on profiles opened from Reels scrolls their grid to that reel\n- Grid feed can open reels in the Reels viewer\n\n#### Stories\n\n- Stories archive with Archive, Insights and People tabs: views, engagement, audience, top viewers and a weekly heatmap\n- Watched tab in the Stories archive lists stories you watched and liked, by person and day\n- Auto-save stories from people you pick to the Gallery or Photos, while you watch or with a background check\n- Story viewer lists redesigned with stats, filter chips with counts, like rings, relation tags and search\n- Archive viewer menu to see viewers, save, share or delete, with likes and reactions\n- Story viewer history shows stories seen, likes and reactions, viewer rank and a growing chart\n- Saved colors and gradient text for story stickers, backgrounds and text\n- Story music starts at 30 seconds, with the length button going up to 45\n- Hide the Recent stories card between stories, and turn off swipe up to reply\n- Confirm likes on highlights with their own switch\n\n#### Messages\n\n- Chat themes replace chat backgrounds: wallpaper, bubble, text and message bar colors, for all chats or one\n- Chat themes get looks, brightness and contrast, full-screen previews, a generator and schedules by time of day\n- Theme collection to share several themes as one file, and a chat theme menu with thumbnails and your most used first\n- Chat filters above your chats: unread, waiting on you or them, groups, unopened, active now, verified, old and muted\n- Deleted messages log with a summary, type filters, day headers, pinned chats and sent and unsent times\n- Deleted messages insights: deletes over time, by type, who deletes most and busiest hours, also per chat\n- Activity notifications redesigned with per-event modes, an Ignored list and a page per person\n- Activity notifications tell you when someone opens, replays or screenshots a view-once you sent\n- Activity log shows who is online or last seen, time online, peak hour, trends and CSV export\n- Typing status page: show to everyone, hide from everyone with exceptions, hide in chosen chats or follow read receipts\n- Activity status button turns your status off or on for a set time or until morning, with a reminder\n- Auto mark seen is split into on reply and on reaction\n- Hidden chats can send discreet notifications or none, silence RyukGram's typing, online and read alerts about them, and their lock also covers opening one from a profile, link or notification\n- Upload audio redone: pick from videos, Files, Photos, Music or Gallery, then trim, speed, pitch, volume and fades\n- Hold the stickers or saved replies button to send an audio file, and hold Gallery to send from your gallery\n- Expand note music and GIFs in a player with cover art, song name and skips\n- GIF from link: paste a Giphy link or ID into any GIF search in chats, comments or stories\n- Auto-save media can save view-once only or skip it, photos or videos only, without saving anything twice\n- Hold-to-send popup shows 6 or 8 people, in your order or never\n- Hide reels in chats can keep the reels you send\n- Hide the label button business and creator accounts see in chats\n\n#### Instants\n\n- Send in full quality posts a gallery photo or video as a sharp Instant to Friends or Close friends, with edits and text\n- Dual camera takes a photo or a video for each camera\n- Gallery button opens one sheet to pick the camera photo and the dual camera selfie, or switch to full quality\n- Turn off Instants removes it from the inbox, home and camera\n- Instants can ignore Camera Control and the volume buttons\n- Hide the Download Instants app pill and banner\n\n#### Calls\n\n- Auto-record every call or only people you pick, added with + or from the call screen\n- Clip button saves the last seconds of a call, with an option to keep only clips\n- Recordings show thumbnails, durations, incoming or outgoing and a Clip tag, and play in the built-in player\n- Call recordings overview: call time, calls and clips per day, busiest hours, audio vs video and who you record most\n\n#### Profiles & people\n\n- User hub for anyone, from their profile or a chat's + menu: everything saved about them and their per-person switches\n- Hide someone's posts across Feed, Reels, Stories and Explore from the user hub, without unfollowing\n- Visit count on profiles you opened before, with a tracking page that can ignore quick visits\n- Profile picture history keeps old pictures, with a before and after compare and stats\n- Tap a profile update to see old and new side by side, and filter tracked changes by date\n- Visited profiles and Watchlist overviews, with a stats card, trends and a change timeline per profile\n- Media Watch can save older posts slowly, wait for Wi-Fi and stay under a storage limit\n- Spoof pronouns, category, link and an award ring on your profile, also copied when cloning\n- Save spoofed profiles as presets and switch between them\n- Hide story rings and award rings on profiles, for everyone or only accounts your filters hide\n- Profile colors fully restyle profiles that have Instagram's own color\n- Follow indicator styles with a live preview, and square profile tiles\n- Save presets for your note colors\n- Preview on profile and search card details\n\n#### Profile analyzer & follow requests\n\n- Profile Analyzer redesigned: follow balance, relationship rings, growth chart, list or grid layout\n- Profile Analyzer can scan on its own every day to every 2 weeks and tell you who followed or left\n- Compare any two scans to see who came and went\n- Bulk follow, unfollow and remove on every list, newest on top with a today, week or month filter\n- Ghost followers use your saved story viewers, plus a Viewers not following you list\n- Follow requests overview with totals, acceptance rate, wait time and a weekly chart\n- Warn before re-following someone you dropped for not following back\n\n#### Gallery & editors\n\n- Photo editor adds Adjust and Filters: exposure, contrast, warmth and 11 filters with strength\n- Video editor adds Adjust, Filters, Speed, rotate, flip and sound from the Gallery, Files or Music\n- Text in the photo and video editors with your installed fonts, colors, box, outline and neon styles\n- Editors straighten up to 45°, trim finer and open inside any Gallery picker before you send\n- Smart folders: save any filter as a folder that fills itself\n- Gallery filters by size, length and custom dates, sorts by length or account and can hide a user or source\n- Move to folder picker with thumbnails, subfolders, search and new folder\n- Import into the Gallery with an account, date, folder and favorite\n- Search your collections by name in the save sheet\n- Storage shows usage by type and source, the largest files, and can clear the cache past a size\n- File names: pick the prefix, username, source and date format for every saved and shared file\n- Save all can export a ZIP with an offline profile report\n- Photo stories with music save as a photo or a video\n- Audio saved from an audio page can open that page again\n\n#### Security & privacy\n\n- Invisible buttons: RyukGram buttons show nothing but keep working, for all of them or just the places you pick\n- Ghost mode hides activity, typing, seen, story views and view-once opens for a while, on a schedule or from Shortcuts\n- Security & Privacy gathers seen receipts, view-once, typing and Instagram notifications in one place\n- Each lock can ask for the passcode only\n- Option to keep RyukGram data unencrypted\n\n#### Advanced & feature flags\n\n- Automatic backups on your own schedule and contents, saved to Files, with reminders and a Shortcuts link\n- Safari extension opens group invites, shared links, audio pages and ig.me links in RyukGram\n- Keep running in background can use location instead of silent audio, so your music keeps playing\n- Feature flag presets for story super likes and a friends row above your chats\n- Installation check: Instagram version, other tweaks, notifications, keychain, background refresh and certificate days\n- Share log file adds device and install details with personal IDs hidden\n- Instagram API page with usage, limits, recent slowdowns and a resume button\n- Launch Instagram once without RyukGram, and clear the app badge\n- Feature lab on the settings home: search, your changes, new flags, watch a screen and a new flag browser\n- Feature lab presets of your own: add any changed flag, switch each one and share them\n- More tested presets, grouped by area: chat details, friend map, photo comments, Search saves, New Saved and more\n- Every MobileConfig config and field in Instagram 457 and 458 is named, with the new ones marked\n\n### 🛠 Fixes\n\n#### Instagram compatibility\n\n- Works on Instagram 457 and 458\n- Story mark seen, mentions and story tools work with Instagram's new story viewer\n- Audio page download works on Instagram's new audio page\n- Do not save recent searches also hides the searches already saved\n- Following feed and Following as the main feed work on every account\n- OLED and custom themes cover the new home, the Following tab, audio pages and your story's viewer list\n- Disable home button refresh and scroll work on every home layout\n- Saved tab and shortcut open Instagram's new Saved screen with search\n- Hide Explore grid, reels tap mode and the reels scrubber work on Instagram's new layouts\n- Expanded view shows the whole reel again on the newer reels player\n- HD download and PiP no longer fail with \"Could not extract video URL\" on some reels\n- Songs from music categories open in Instagram's player so you can trim them\n- Suppress surveys also hides the survey card at the top of the feed\n- Shared links drop every Instagram tracker, new ones included\n- Activity tab keeps the tab bar visible\n- Video calls no longer crash on iOS 15 when the camera turns on\n- Stories no longer crash on open on iOS 15, and the home feed loads every time\n- Hide followers and hide me from lists are removed, Instagram blocks them now\n\n#### Messages\n\n- Sideloaded installs keep deleted messages, view-once capture and chat sounds working with Instagram closed, on every account\n- Saving and marking view-once photos and videos works again on accounts with Instagram's newer disappearing-media viewer\n- Instagram no longer freezes in Messages with keep deleted messages on\n- Seen under your last message updates again with local DM seen on\n- Send view receipts stays on after a restart, and marking a view-once seen no longer lets the next one through\n- Message peek works on accounts with a free preview limit\n- Hide Plus upsells also removes the See preview paywall and peek upsells\n- Auto-save media no longer misses what arrives while you're on another account\n- Hidden chats stay shown after a restart when Hide again is set to Never\n- Full last active date shows in chats again\n- Deleted messages from others are readable in light mode again\n- Shared reel and audio links opened in RyukGram go to the right page\n\n#### Stories & Instants\n\n- Story peek works on the new story tray, plays videos and no longer shows See preview\n- Muted accounts stay at the end of the story tray with local story seen on, and your own ring no longer looks watched\n- Story downloads always keep the account in the file name\n- Holding the story text color dropper opens the full color picker again\n- Liking a repost likes it instead of asking for the note like confirm\n- Remove screenshot alert also stops Instagram logging screenshots of stories, posts and profiles\n- Confirm Instants capture works on every camera layout and no longer puts one picture in both dual views\n- Instants marked seen stay seen after a restart\n- Instants download no longer saves the Add yours sticker instead of the photo\n- Instants from the gallery no longer fall back to the camera photo\n- Instants buttons stay in place on every header layout\n\n#### Profiles & filters\n\n- Profile Analyzer no longer lists people who follow you as not following back\n- Follows and unfollows from analyzer lists show after the next scan\n- Watchlist follow-back checks use fewer Instagram requests\n- Last active no longer shows 1970 when Instagram has no time for someone\n- Hidden words match whole words, so \"cat\" no longer hides \"category\"\n- Hide AI content no longer hides posts Instagram hasn't labeled as AI\n- Filters never hide your own posts, comments or story, or a post or reel you open from a profile\n- Reel date no longer covers the profile picture in reels opened from DMs, profiles or Explore\n- Tab bar no longer keeps a colored profile's color after you leave it\n- Profiles opened from Profile Analyzer follow your theme\n\n#### Interface & stability\n\n- Settings left at their default no longer read as off after a restart\n- App icon, the Classic navigation preset and Disable all tweak options apply fully and stay after a restart\n- Instagram Plus Apply restarts right away and its switches no longer ask to restart each time\n- Opening the Gallery right after launch no longer freezes Instagram\n- Gallery filters no longer list people from locked folders\n- Download progress moves smoothly and quick downloads no longer sit at 0%\n- Expanded videos start right away, and call recordings open without freezing\n- Confirm Reels refresh also asks when you tap the Reels tab again\n- Notifications show during calls\n- Backups and restores keep running when the screen locks\n- Songs saved in music categories keep their cover and play after their links expire\n- GIF favorites no longer show Instagram's empty message over your favorites\n\n### ⚠️ Known issues\n\n- Unfollow confirmation is missing on profiles in Instagram 446 and later"
+        }
+      ]
+    },
+    {
+      "name": "RedditDeluxe",
+      "bundleIdentifier": "com.reddit.Reddit",
+      "developerName": "surrel14",
+      "subtitle": "Reddit with added features!",
+      "localizedDescription": "RedditDeluxe：官方 Reddit 客户端自动注入增强 tweak（RedditFilter 可复现构建），随 Reddit 官方版本同步更新",
+      "iconURL": "https://raw.githubusercontent.com/tomoya06/esign-tmy-sources/main/assets/icons/redditdeluxe.png",
+      "tintColor": "FF4500",
+      "category": "social",
+      "version": "2026.40.0",
+      "versionDate": "2026-10-07T18:46:26Z",
+      "versionDescription": "• Reddit updated to v2026.50.0",
+      "downloadURL": "https://gh-proxy.com/https://github.com/surrel14/RedditFilter/releases/download/v2026.40.0/RedditDeluxe_v2026.40.0.ipa",
+      "size": 139614818,
+      "versions": [
+        {
+          "version": "2026.50.0",
+          "date": "2026-12-15",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.50.0.+.RedditFilter.ipa",
+          "size": 150392824,
+          "localizedDescription": "• Reddit updated to v2026.50.0"
+        },
+        {
+          "version": "2026.49.0",
+          "date": "2026-12-08",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.49.0.+.RedditFilter.ipa",
+          "size": 149192595,
+          "localizedDescription": "• Reddit updated to v2026.49.0"
+        },
+        {
+          "version": "2026.48.1",
+          "date": "2026-12-02",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/Reddit.v2026.48.1.+.RedditFilter.ipa",
+          "size": 148794622,
+          "localizedDescription": "• Reddit updated to v2026.48.1"
+        }
+      ]
+    },
+    {
+      "name": "Apollo for Reddit",
+      "bundleIdentifier": "com.christianselig.Apollo",
+      "developerName": "Christian Selig (& Apollo-Reborn contributors)",
+      "subtitle": "Apollo-Reborn build with Liquid Glass patch",
+      "localizedDescription": "Apollo-Reborn is the community-maintained Apollo sideload build powered by the Apollo-Reborn tweak.\n\nIt restores custom API support, media fixes, uploads, inline media, translation, saved categories, Home Screen and Lock Screen widgets, Liquid Glass support on iOS 26+, and the rest of the project’s ongoing fixes and enhancements.\n\nThis full build includes Apollo’s working app extensions and Apollo-Reborn widgets. It is intended for AltStore Classic, SideStore, and Feather. Apollo-Reborn is not compatible with AltStore PAL.\n\nThis project is not affiliated with Apollo or Christian Selig.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Apollo-Reborn/icon.webp",
+      "tintColor": "#6050F0",
+      "category": "social",
+      "version": "4.3.1",
+      "versionDate": "2027-01-01T05:39:28Z",
+      "versionDescription": "### Features\n\n- Give each **saved category** a color and a symbol under Settings → Apollo Reborn → Saved Categories, and see them on the saved triangle of posts and comments (#1978, #1982: @DeltAndy123, @icpryde)\n  - A saved item's ••• and hold menus have **Categories** to change where it's filed; before, you could only pick one right after saving. In the comments, hold the save button for the same list\n  - With All Items showing, the Saved page names each item's category\n- Add three **app icons**: Glitch.exe and Blueprint in Helios, and Duo in Concepts (#2000: @IllIIllIllIllII)\n\n### Fixes\n\n- Fix **Pixel Pals** crashing Apollo, or losing the ball, when you fed your pet or started a game while another game was still going (#2001: @icpryde)\n- Fix a crash while a **picture** was loading and there wasn't enough memory to draw its blurry preview (#2001: @icpryde)\n- Open links written as **app://** on their web page, instead of a tap doing nothing and Open in Safari crashing Apollo (#1981: @EricKirschenmann)\n- Go straight to YouTube when it won't play a video in the post, such as an age-restricted one, with **YouTube** set to Play in Post, instead of stopping at an error in the classic player first (#1980: @icpryde)\n- Keep a **message thread** open on the same message when you fold, unfold or turn the **iPhone Duo**, along with what you're typing, instead of closing the phone taking you back to Boxes (#2003: @icpryde)\n  - On any iPhone with Liquid Glass off, tapping the message box no longer leaves the conversation blank until you scroll\n- Stop the picture covering a post's **NSFW** or **Spoiler** tag when its flair is longer than its title, and stop cutting those flairs short (#1986: @icpryde)\n- Keep the **search bar** when you come back from a subreddit's search results with Subreddit Headers on and Liquid Glass, instead of it going away while the list was still filtered, and clear the search with one tap of its ⊗ (#1988: @icpryde)\n  - On an open **iPhone Duo** in landscape, searching a subreddit no longer leaves a blank gap under the search bar\n- Keep the text centered while you type a subreddit's name in the **feed title** on Liquid Glass, instead of it jumping to the right once there's nothing left to suggest (#1987: @icpryde)",
+      "downloadURL": "https://github.com/Apollo-Reborn/Apollo-Reborn/releases/download/v1.15.11_4.3.1/Apollo-Reborn-4.3.1.ipa",
+      "size": 142642683,
+      "versions": [
+        {
+          "version": "1.15.11-0.1.3",
+          "date": "2026-11-17T03:39:12Z",
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.3/Apollo-1.15.11_ApolloPatcher_0.1.3.ipa",
+          "size": 71040706,
+          "localizedDescription": "ApolloPatcher v0.1.3 for Apollo 1.15.11; custom Reddit API credentials. Requires iOS 15.0 or later."
+        },
+        {
+          "version": "1.15.11-0.1.0",
+          "date": "2026-02-18T11:15:37Z",
+          "downloadURL": "https://github.com/ichitaso/ApolloPatcher/releases/download/v0.1.0/Apollo-1.15.11_ApolloPatcher_0.1.0.ipa",
+          "size": 111555956,
+          "localizedDescription": "Revived Apollo with configurable Reddit API key — bring your own credentials."
+        }
+      ]
+    },
+    {
+      "name": "Chance",
+      "bundleIdentifier": "com.moffatman.chan",
+      "developerName": "Callum Moffat",
+      "subtitle": "Imageboard browser for iOS and Android",
+      "localizedDescription": "Chance is an imageboard browser built with Flutter for iOS and Android, with features like multi-column layout, media gallery, saved threads, filters, and archive support.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Chance/icon.webp",
+      "tintColor": "#497C4A",
+      "category": "social",
+      "version": "1.2.9",
+      "versionDate": "2026-11-22T21:26:03Z",
+      "versionDescription": "**You will not be able to downgrade from this version due to changes in the saved database format. Please backup before upgrading if you want to be able to downgrade**\r\n\r\n---\r\n\r\n## New Features\r\n\r\n- iPhone Duo interface\r\n  - Sidebar aligned with iOS standard\r\n  - Status bar handling\r\n  - New compact sidebar layout for different functions\r\n  - Swipe left/right at bottom of screen to switch tabs even with sidebar layout\r\n- AyaseQuart archive support\r\n- Rewrite of tree comment tracking\r\n  - For \"new posts inserted at bottom\" mode (default)\r\n  - Goal is that posts are never inserted into existing/scrolled-past trees\r\n  - Add the parent as a dimmed context in the inserted subtrees\r\n- Customizable filter highlight color\r\n  - Matched text is highlighted specifically\r\n- Text highlighting combines across multiple sources\r\n\r\n## General Improvements\r\n\r\n- Added video gestures and controls to soundposts\r\n- Better handling of Reddit login firewall\r\n  - Added alternative API to /morechildren\r\n- Added haptic feedback in a lot of places\r\n- Tweaks to the luck algorithm\r\n- Show usernames as Reddit quotelinks instead of identifiers (not relevant)\r\n- Long-press \"#\" button in search page to open a board/thread/comment by URL\r\n- Use alternative FoolFuuka search page to bypass server-side block\r\n- Rewrite archive handling\r\n  - Goal is that thread doesn't get stuck in archived mode\r\n- Optimized new tab board picker\r\n  - If closed without picking a board, the new tab will be closed too\r\n  - Appears instantly without flash of empty catalog\r\n- Added a long-press menu to cross-thread quotelinks\r\n- Drag to reorder saved threads in drawer (when sorting by order added)\r\n\r\n## Tweaks\r\n\r\n- Board switcher optimizations\r\n- Smarter selection of next tab after closing a tab\r\n- Format boards according to site in error messages\r\n- Optimized xenforo-based forum loading performance\r\n- Hero animation from rich link thumbnails\r\n- \"hn\" shortcut for Hacker News in board switcher\r\n- Optimized shorter thread indicator menu error messages\r\n- Don't insert (OP) quotelink on top level Reddit comments\r\n- Try to preserve Reddit title when thread is deleted\r\n- Rewrote search query pagination interface\r\n- Centered active thread in catalog instead of aligning to bottom\r\n- New style for selected threads to match tabs\r\n- Better support for cyclic/infinite threads on dvach and 8chan\r\n- Highlight currently selected board in board switcher\r\n\r\n## Bugfixes\r\n\r\n- Scrolling to top when tapping buttons at top of screen (iPad, iPhone Duo)\r\n- Timeout when trying to register with Firebase notifications\r\n- Gray screen flash in captcha popup\r\n- False-positive compatibility error due to cached GREASE TLS algorithms\r\n- Broken videos when swiping quickly on Reddit\r\n- Some boards on 8chan tried to post 5 images per post instead of 3\r\n- Potential fixes for \"App not responding\" on Android\r\n- (Dead) seen in quotelinks in search results\r\n- (OP) not seen in quotelink search results\r\n- Try to avoid stale site data when files per post changes\r\n- Newly discovered pages were not marked as unread\r\n- Missing handling for loading a forum post from an unloaded page\r\n- Attachment preloading errors popped up for background threads\r\n- Reloading threads could get stuck if switching tab during load\r\n- Post scroll position was not optimal when loading an earlier forum page\r\n- Poor handling of non-existent subreddits\r\n- Cancelling one http/2 request could break the others on the same connection\r\n- Reddit crossposts with quotes had broken OPs\r\n- Cloudflare could popup from reply box image suggestion requests\r\n- Edited posts not properly recognized as changed\r\n- Reddit threads could be come corrupted on boards with very high identifier values\r\n- Error loading reddit children could cause an improper alert popup\r\n- Replies count/button not shown in split tree scenario\r\n- Transient message popups had no height cap\r\n- Thread auto-update would try to extend deep comment chains\r\n  - Since this is now heavily restricted by Reddit, just refresh the thread root\r\n- new/unseen label always shown on unloaded comments on Reddit\r\n- Post highlighting transitioned at end of refresh instead of at beginning\r\n- Comment loading errors were not dismissible by tapping in the background\r\n- Posting on holotower gave an error message since PHP update\r\n- gelbooru image urls could not be loaded due to their hotlink protection\r\n- Reddit username /u/ prefix handling was not consistent\r\n- Non-favourited subreddits would disappear after 3 days\r\n- Many search query fields would not enable the search button when changing them\r\n- OP post always grew in height on load when discovering how many replies it had\r\n- Long search filters got cut off in the search history\r\n- Thread had to reload when switching between one/two pane layout\r\n- Rich links could get cut off when width was limited\r\n- QUIC and HTTP/3 crash fixes\r\n- Poor handling of some weird dvach sticky threads\r\n- Precaching attempted to download deleted files\r\n- Reordering watched threads from drawer broke in reverse-sort order",
+      "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B126-forked-engine/Chance.ipa",
+      "size": 32818095,
+      "versions": [
+        {
+          "version": "1.2.9",
+          "date": "2026-11-22",
+          "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B126-forked-engine/Chance.ipa",
+          "size": 32818095,
+          "localizedDescription": "You will not be able to downgrade from this version due to changes in the saved database format. Please backup before upgrading if you want to be able to downgrade\r\n\r\n---\r\nNew Features\r\n\r\n- iPhone Duo interface\r\n  - Sidebar aligned with iOS standard\r\n  - Status bar handling\r\n  - New compact sidebar layout for different functions\r\n  - Swipe left/right at bottom of screen to switch tabs even with sidebar layout\r\n- AyaseQuart archive support\r\n- Rewrite of tree comment tracking\r\n  - For \"new posts inserted at bottom\" mode (default)\r\n  - Goal is that posts are never inserted into existing/scrolled-past trees\r\n  - Add the parent as a dimmed context in the inserted subtrees\r\n- Customizable filter h…"
+        },
+        {
+          "version": "1.2.9",
+          "date": "2026-08-28",
+          "downloadURL": "https://github.com/moffatman/chan/releases/download/v1.2.9%2B124-forked-engine/Chance.ipa",
+          "size": 32710607,
+          "localizedDescription": "*Note: you may get spammed with Cloudflare popups on first launch of this version, this is normal to refresh how many files are supported for each site*\r\nNew Features\r\n\r\n- Cookie editor\r\n- Reddit login\r\n  - Just to bypass 403 error for now, no voting\r\n- Setting to disable HTTP/3\r\n  - Appears to be blocked in Russia\r\nGeneral Improvements\r\n\r\n- Setting to go back to continuously scrollable tabs\r\nTweaks\r\n\r\n- Use single file pickers when site only supports one file\r\n- Put selected files on the right of file add buttons\r\n- New highlight effect for tabs\r\n- Restored the /slashes/ to the tab switcher\r\n- \"Full filename\" popup is now selectable\r\n- Tried to optimize file converter to avoid multiple pass…"
+        }
+      ]
+    },
+    {
+      "name": "CoolapkDesktop",
+      "bundleIdentifier": "com.coolapk.desktop",
+      "developerName": "coolapk-desktop",
+      "subtitle": "非官方酷安第三方客户端",
+      "localizedDescription": "基于 Tauri 2、Vue 3 和 Rust 的非官方酷安第三方客户端，支持浏览动态、搜索、收藏、私信等功能。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/CoolapkDesktop/icon.webp",
+      "tintColor": "#24C8DB",
+      "category": "social",
+      "version": "1.52.0",
+      "versionDate": "2026-12-29T01:39:34Z",
+      "versionDescription": "## v1.52.0 更新日志\r\n\r\n比较范围：`v1.51.3 → v1.52.0`\r\n\r\n### 新增\r\n- **更新包下载线路与加速代理配置**：在“启动与更新”设置中支持选择更新包下载线路（自动 / 加速代理优先 / 仅 GitHub 直连）、切换内置代理节点与自定义 HTTPS 加速代理地址，并在节点不可用时自动回退。\r\n\r\n\r\n### 优化\r\n- **桌面窄窗口半透明渐进模糊标题栏**：Windows / Linux 窄窗口顶部自绘窗口控制栏改为浮层半透明渐进模糊；首页、搜索、话题聚合详情、挂件页与动态详情页在顶栏收起或滚动时，正文可平滑延伸至控制栏后方并渐进模糊，顶栏展开时无缝衔接原有底色或液态玻璃。\r\n- **动态详情页顶栏自动收起**：移动布局（含桌面窄窗口）在动态详情页向下阅读时，顶部作者栏随底部操作栏同步上滑收起，评论排序栏同步上移贴齐顶部安全区并保留渐进模糊，反向滚动或回顶自动恢复；关闭官方移动详情样式时也支持随滚动自动收起移动顶栏。\r\n- **桌面端看图栏防误触布局**：在启用自绘窗口控制栏的桌面端，将“退出看图”按钮改为左上角「返回」入口，避免与右上角窗口关闭按钮相邻造成误关软件，同时优化窄窗口下图片操作按钮居中排布。\r\n\r\n### 修复\r\n- **登录窗口 567 拦截问题**：修复打开登录窗口直接导航被酷安 567 安全策略拦截的问题，改为先经由酷安主站跳板页再跳转登录页。\r\n- **评论相对时间停滞与旧缓存覆盖**：修复评论相对时间被详情缓存中的旧文案覆盖冻结、以及页面保活期间长期不更新的问题，改为优先按精确时间戳动态计算并定期刷新，同时避免旧缓存覆盖最新点赞与回复数据。\r\n- **安卓话题页发布按钮遮挡**：修复安卓端话题页右下角发布按钮与系统底部虚拟导航栏重合的问题。",
+      "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
+      "size": 9403058,
+      "versions": [
+        {
+          "version": "1.52.0",
+          "date": "2026-12-29T01:39:34Z",
+          "downloadURL": "https://github.com/coolapk-desktop/coolapk-desktop/releases/download/v1.52.0/coolapk-v1.52.0-ios-arm64-unsigned.ipa",
+          "size": 9403058,
+          "localizedDescription": "## v1.52.0 更新日志\r\n\r\n比较范围：`v1.51.3 → v1.52.0`\r\n\r\n### 新增\r\n- **更新包下载线路与加速代理配置**：在“启动与更新”设置中支持选择更新包下载线路（自动 / 加速代理优先 / 仅 GitHub 直连）、切换内置代理节点与自定义 HTTPS 加速代理地址，并在节点不可用时自动回退。\r\n\r\n\r\n### 优化\r\n- **桌面窄窗口半透明渐进模糊标题栏**：Windows / Linux 窄窗口顶部自绘窗口控制栏改为浮层半透明渐进模糊；首页、搜索、话题聚合详情、挂件页与动态详情页在顶栏收起或滚动时，正文可平滑延伸至控制栏后方并渐进模糊，顶栏展开时无缝衔接原有底色或液态玻璃。\r\n- **动态详情页顶栏自动收起**：移动布局（含桌面窄窗口）在动态详情页向下阅读时，顶部作者栏随底部操作栏同步上滑收起，评论排序栏同步上移贴齐顶部安全区并保留渐进模糊，反向滚动或回顶自动恢复；关闭官方移动详情样式时也支持随滚动自动收起移动顶栏。\r\n- **桌面端看图栏防误触布局**：在启用自绘窗口控制栏的桌面端，将“退出看图”按钮改为左上角「返回」入口，避免与右上角窗口关闭按钮相邻造成误关软件，同时优化窄窗口下图片操作按钮居中排布。\r\n\r\n### 修复\r\n- **登录窗口 567 拦截问题**：修复打开登录窗口直接导航被酷安 567 安全策略拦截的问题，改为先经由酷安主站跳板页再跳转登录页。\r\n- **评论相对时间停滞与旧缓存覆盖**：修复评论相对时间被详情缓存中的旧文案覆盖冻结、以及页面保活期间长期不更新的问题，改为优先按精确时间戳动态计算并定期刷新，同时避免旧缓存覆盖最新点赞与回复数据。\r\n- **安卓话题页发布按钮遮挡**：修复安卓端话题页右下角发布按钮与系统底部虚拟导航栏重合的问题。"
+        }
+      ]
+    },
+    {
+      "name": "Doer",
+      "bundleIdentifier": "com.naine.doer",
+      "developerName": "moliango",
+      "subtitle": "A native iOS client for Linux.do",
+      "localizedDescription": "A native iOS client for Linux.do — UIKit + Swift, no SwiftUI in the main app.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Doer/icon.webp",
+      "tintColor": "#4080E0",
+      "category": "social",
+      "version": "1.8.8.1",
+      "versionDate": "2026-11-17T09:01:54Z",
+      "versionDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.8...v1.8.8.1",
+      "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
+      "size": 28504713,
+      "versions": [
+        {
+          "version": "1.8.8.1",
+          "date": "2026-11-17T09:01:54Z",
+          "downloadURL": "https://github.com/moliango/doer/releases/download/v1.8.8.1/doer-unsigned.ipa",
+          "size": 28504713,
+          "localizedDescription": "**Full Changelog**: https://github.com/moliango/doer/compare/v1.8.8...v1.8.8.1"
+        }
+      ]
+    },
+    {
+      "name": "Jerkgram",
+      "bundleIdentifier": "com.jerkgram.ios",
+      "developerName": "Jerkgram",
+      "subtitle": "An unofficial Telegram client for iOS",
+      "localizedDescription": "An unofficial Telegram client for iOS with local chat folders, message edit history and optional backup encryption. Push notifications are currently unavailable.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Jerkgram/icon.webp",
+      "tintColor": "#482E42",
+      "category": "social",
+      "version": "13.5",
+      "versionDate": "2026-12-31T13:24:27Z",
+      "versionDescription": "![Jerkgram 2.0.1 for iOS](https://raw.githubusercontent.com/jerkgram/Jerkgram-iOS/v2.0.1/assets/readme/hero.png)\n\n**Stable · Build 248 · Telegram 13.5 · iOS 15+**\n\n[**Download IPA · Скачать IPA**](https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.1/Jerkgram-2.0.1.ipa) · [Install](https://jerkgram.app/#download) · [Установка](https://jerkgram.app/ru/#download)\n\n## What’s new since 2.0.0\n\n- **Startup after updating** · Fixed a launch issue when installing over Build 243. Jerkgram checks the existing account storage before opening it and keeps the app passcode check in place.\n- **Settings backgrounds** · Video avatars can keep playing behind nested settings pages. Returning to the main page reuses the same player when available. Leaving settings releases it. Low Power Mode and Reduce Motion still use a still image.\n- **Shared settings** · Turn on “Shared settings for all accounts” at the bottom of Jerkgram settings to share supported preferences, including tabs, appearance, Ghost Mode and retention periods. It starts off. Turning it off restores each account’s previous choices. Chat exceptions, history and files stay separate.\n- **Forum topics** · Selecting an author’s messages checks the current topic, including General. In large topics, Jerkgram narrows the search by date when results disagree, avoiding a full scan where possible.\n- **Undo deletion** · When you leave a topic, the undo bar can stay visible for eligible local copies. Tapping Undo near the end of the countdown cancels the pending deletion. Dismissing a bar twice no longer applies the action twice.\n- **Reactions** · Fixed a case where a delayed update could mark reactions unread again after “Read all”.\n- **Local storage** · Cleanup can continue with verified files when a history entry is missing. Unverified data is left untouched.\n- **Music** · Playback controls follow the account that started the track. “Go to message” opens the original chat or topic when the source is available. Track titles and artist names handle hidden separators more reliably.\n- **Share sheet** · A single video can open the chat list without waiting for a history import check. Sharing a link preserves accompanying attachments. A single contact opens the field picker. If the contact cannot be read, the full card is not sent.\n\n**Sharing limitation** · Direct chat selection requires the app and its extension to have access to the same App Group. If signing does not provide that access, the extension explains why chats are unavailable.\n\nOn a fresh install, turn on the music player and local history in Jerkgram settings if you want them. **Sign the IPA before installing.** Jerkgram has no push notifications. You can keep the official Telegram app installed alongside it for alerts.\n\n[Full changelog](https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.1/CHANGELOG.md) · [Verify the download](https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.1/docs/RELEASES.md)\n\n---\n\n## Что нового после 2.0.0\n\n- **Запуск после обновления** · Исправили сбой при установке поверх сборки 243. Перед открытием аккаунтов Jerkgram проверяет существующее хранилище. Проверка код-пароля приложения сохраняется.\n- **Видеофон настроек** · При переходе в разделы настроек видеоаватар продолжает воспроизводиться на фоне. При возврате на главный экран настройки используют тот же плеер, пока он доступен. При выходе из настроек плеер освобождается. В режиме энергосбережения и при включённом уменьшении движения фон остаётся статичным.\n- **Общие настройки** · Внизу страницы Jerkgram появился переключатель «Общие настройки для всех аккаунтов». Он позволяет синхронизировать вкладки, оформление, режим призрака, сроки хранения и другие параметры на устройстве. По умолчанию он выключен. При отключении возвращаются прежние настройки каждого аккаунта. Исключения для чатов, история и файлы остаются раздельными.\n- **Темы форума** · При выборе сообщений автора Jerkgram проверяет, что они относятся к открытой теме, включая «Общие». Если результаты поиска расходятся, в больших темах клиент уточняет выборку по датам, чтобы по возможности не перебирать всю переписку.\n- **Отмена удаления** · При выходе из темы панель отмены может оставаться на экране для выбранных локальных копий. Исправили ошибку, из-за которой удаление срабатывало после отмены в конце отсчёта. Повторное закрытие панели больше не дублирует действие.\n- **Реакции** · После нажатия «Прочитать все» запоздавшее обновление могло снова пометить реакции непрочитанными. Исправили эту ошибку.\n- **Локальное хранилище** · Если одной записи истории не хватает, очистка остальных проверенных файлов продолжается. Данные, которые не удалось проверить, сохраняются.\n- **Музыка** · При переключении аккаунтов плеер управляет треком из того аккаунта, где началось воспроизведение. «Перейти к сообщению» открывает исходный чат или тему, если сообщение доступно. Исправили обработку скрытых разделителей в названиях треков и именах исполнителей.\n- **Меню «Поделиться»** · При отправке одного видео список чатов открывается без ожидания проверки импорта истории. Ссылка сохраняет соседние вложения. Для одного контакта можно выбрать поля. Если карточку не удалось прочитать, приложение не отправит её целиком.\n\n**Ограничение при отправке** · Для выбора чата приложению и расширению нужен доступ к одной группе App Group. Если подпись не даёт такого доступа, расширение объяснит, почему список чатов недоступен.\n\nНа чистой установке плеер и локальную историю можно включить в настройках Jerkgram. **Перед установкой подпишите IPA.** В Jerkgram нет push-уведомлений. Для них можно оставить официальный Telegram на том же устройстве.\n\n[Все изменения](https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.1/CHANGELOG_RU.md) · [Проверка загрузки](https://github.com/jerkgram/Jerkgram-iOS/blob/v2.0.1/docs/RELEASES.md)\n\n---\n\n**SHA-256 · `Jerkgram-2.0.1.ipa`**\n\n`96a42d30b67e6b84cb4786277571f964d4336f56d41a5b74286350a761986757`\n\n[Source · Исходники](https://github.com/jerkgram/Jerkgram-iOS/tree/v2.0.1) · [SHA256SUMS](https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.1/SHA256SUMS.txt) · [iOS](https://t.me/JerkgramiOS) · [Community](https://t.me/JerkgramCommunity)",
+      "downloadURL": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.1/Jerkgram-2.0.1.ipa",
+      "size": 104804278,
+      "versions": [
+        {
+          "version": "13.5",
+          "date": "2026-12-31",
+          "downloadURL": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v2.0.1/Jerkgram-2.0.1.ipa",
+          "size": 104804278,
+          "localizedDescription": "Stable · Build 248 · Telegram 13.5 · iOS 15+\n\nDownload IPA · Скачать IPA · Install · Установка\nWhat’s new since 2.0.0\n\n- Startup after updating · Fixed a launch issue when installing over Build 243. Jerkgram checks the existing account storage before opening it and keeps the app passcode check in place.\n- Settings backgrounds · Video avatars can keep playing behind nested settings pages. Returning to the main page reuses the same player when available. Leaving settings releases it. Low Power Mode and Reduce Motion still use a still image.\n- Shared settings · Turn on “Shared settings for all accounts” at the bottom of Jerkgram settings to share supported preferences, including tabs, appearanc…"
+        },
+        {
+          "version": "12.9.2",
+          "date": "2026-09-10",
+          "downloadURL": "https://github.com/jerkgram/Jerkgram-iOS/releases/download/v1.0.2/Jerkgram-1.0.2.ipa",
+          "size": 87462123,
+          "localizedDescription": "Jerkgram 1.0.2\r\n\r\nStable release — Build 138  \r\nBased on Telegram for iOS 12.9.2.\r\n\r\nThis release includes all changes accumulated since Jerkgram 1.0.0, including the Beta 1 and Beta 2 development cycles.\r\nWhat's new since 1.0.0\r\n📱 Install Jerkgram alongside Telegram\r\n\r\nJerkgram now uses its own Bundle ID:\r\n\r\ncom.jerkgram.ios\r\n\r\nThe official Telegram app no longer needs to be removed before installing Jerkgram. Both apps can stay installed on the same device.\r\n\r\n> Upgrading from an older Jerkgram version?  \r\n> Removing the old Jerkgram installation before installing 1.0.2 is recommended. Versions using the previous Bundle ID may otherwise remain as a second, separate Jerkgram installation.…"
+        }
+      ]
+    },
+    {
+      "name": "Pixiv-SwiftUI",
+      "bundleIdentifier": "org.eu.eslzzyl.Pixiv-SwiftUI",
+      "developerName": "Eslzzyl",
+      "subtitle": "基于 SwiftUI 的 Pixiv 第三方客户端",
+      "localizedDescription": "基于 SwiftUI 开发的 Pixiv 第三方客户端，支持 iOS/iPadOS/macOS。提供插画、漫画与小说的推荐、排行榜、搜索与收藏，内置评论系统、批量下载、数据导入导出、深色模式与主题自定义。",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Pixiv-SwiftUI/icon.webp",
+      "tintColor": "#13A1FD",
+      "category": "social",
+      "version": "0.17.2",
+      "versionDate": "2026-12-22T03:33:47Z",
+      "versionDescription": "此版本仅涉及 macOS 的两个问题修正，iOS 用户可以跳过。\r\n\r\n修复：\r\n- 插画详情页和预览窗口画质不一致时的崩溃\r\n- 预览窗口加载进度圆环和图片信息重叠的问题\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.1...v0.17.2",
+      "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+      "size": 13402745,
+      "versions": [
+        {
+          "version": "0.17.2",
+          "date": "2026-12-22T03:33:47Z",
+          "downloadURL": "https://github.com/Eslzzyl/Pixiv-SwiftUI/releases/download/v0.17.2/Pixiv-SwiftUI.ipa",
+          "size": 13402745,
+          "localizedDescription": "此版本仅涉及 macOS 的两个问题修正，iOS 用户可以跳过。\r\n\r\n修复：\r\n- 插画详情页和预览窗口画质不一致时的崩溃\r\n- 预览窗口加载进度圆环和图片信息重叠的问题\r\n\r\npixiv-tags-data commit: 541521c99539d08d1aec7a5e01dbf15068eadca0\r\n\r\n**Full Changelog**: https://github.com/Eslzzyl/Pixiv-SwiftUI/compare/v0.17.1...v0.17.2"
+        }
+      ]
+    },
+    {
+      "name": "Unbound",
+      "bundleIdentifier": "com.hammerandchisel.discord",
+      "developerName": "Unbound Team",
+      "subtitle": "A client modification for Discord on mobile.",
+      "localizedDescription": "A client modification for the official Discord mobile app. Install plugins, themes, fonts, and icon packs on Discord without patching the app manually.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/Unbound/icon.webp",
+      "tintColor": "#AA454D",
+      "category": "social",
+      "version": "355.0_1.13.2",
+      "versionDate": "2026-11-26T19:39:30Z",
+      "versionDescription": "The most recent stable loader, currently discord-355.0-ios and discord-355.10-android-loader-1.13.0.",
+      "downloadURL": "https://github.com/marioparaschiv/unbound/releases/download/loader-latest/Unbound.ipa",
+      "size": 85561973,
+      "versions": [
+        {
+          "version": "2.2.6-c91537b",
+          "date": "2024-11-13",
+          "downloadURL": "https://cdn.omnidev.org/Enmity_c91537b-OZ.ipa",
+          "size": 101167104,
+          "localizedDescription": ""
+        },
+        {
+          "version": "2.2.6",
+          "date": "2024-11-05",
+          "downloadURL": "https://cdn.omnidev.org/Enmity_1-Zn.ipa",
+          "size": 103809024,
+          "localizedDescription": ""
+        }
+      ]
+    },
+    {
+      "name": "VRCM",
+      "bundleIdentifier": "io.github.vrcmteam.vrcm",
+      "developerName": "vrcm-team",
+      "subtitle": "Bring your VRChat social life to your phone",
+      "localizedDescription": "VRCM is a cross-platform VRChat companion focused on social connection and convenience. Explore your social circles, remember time spent together, and move smoothly from shared links to worlds, interactions, and real-world meetups.",
+      "iconURL": "https://raw.githubusercontent.com/bebound/AltGallery/refs/heads/master/apps/VRCM/icon.webp",
+      "tintColor": "#70B0F0",
+      "category": "social",
+      "version": "1.1.7",
+      "versionDate": "2026-12-22T22:26:39Z",
+      "versionDescription": "## 新增\n\n- 支持通过 Steam、Meta、Google、Apple 或 Discord 登录，也可以在另一台已登录的设备上扫码确认。\n- 首页新增群组房间标签，好友动态可以同时筛选多种活动。\n- 支持展示和编辑 VRChat 勋章，发送或回复戳一戳时可选择库存表情和自定义表情。\n- 可检查并选择领取商店免费道具和 VRC+ 礼包。\n\n## 优化\n\n- 大屏搜索支持并排查看结果和详情，剪贴板可以识别分享文案中的 VRChat 链接和内容 ID。\n- 世界标签按类别编辑，世界详情显示 AI 使用声明。收藏分组支持横向切换和长按管理。\n- Windows 启动更快，macOS 使用原生窗口控件。Android 选图支持系统照片选择器。\n- Android 和 iOS 新增用户体验改进计划。使用统计可在“隐私与数据”中关闭，崩溃和错误报告仍会发送。\n\n## 修复\n\n- 修复取消添加账号时退出当前会话，以及部分模型切换记录缺失的问题。\n- 修复 VRC+ 额外世界收藏夹未显示，以及收藏列表与编辑结果不同步的问题。\n- 修复桌面端首页滚动回跳和 macOS 窗口最小化后 Dock 缩略图缺失的问题。\n\n****************\n\n## New Features\n\n- Sign in with Steam, Meta, Google, Apple, or Discord, or scan a QR code with a device where you’re already signed in.\n- Find group instances in a dedicated Home tab and combine multiple filters in the friend activity feed.\n- Display and edit VRChat badges, and choose inventory or custom emoji when sending or replying to a Boop.\n- Check for free store items and VRC+ bundles and choose which ones to claim.\n\n## Optimizations\n\n- View search results and details side by side on large screens. Clipboard detection recognizes VRChat links and content IDs embedded in shared text.\n- Edit world tags by category, see AI usage disclosures on world pages, and long-press a favorite group in the horizontal list to manage it.\n- Windows starts faster, macOS uses native window controls, and Android supports the system photo picker.\n- Android and iOS now include a User Experience Improvement Program. You can turn off usage analytics in Privacy & Data. Crash and error reporting stays on.\n\n## Bug Fixes\n\n- Canceling an account addition keeps the current session active. Avatar changes that went missing now appear in the activity feed.\n- Fixed missing extra VRC+ world favorite groups and lists that did not reflect saved changes.\n- Fixed scrolling jumps on the desktop Home page and missing Dock thumbnails for minimized windows on macOS.\n\n详情 / Details: <https://github.com/vrcm-team/VRCM/tree/main/docs/releases/1.1.7.md>",
+      "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.7/VRCM-v1.1.7.ipa",
+      "size": 27135355,
+      "versions": [
+        {
+          "version": "1.1.7",
+          "date": "2026-12-22",
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.1.7/VRCM-v1.1.7.ipa",
+          "size": 27135355,
+          "localizedDescription": "新增\n\n- 支持通过 Steam、Meta、Google、Apple 或 Discord 登录，也可以在另一台已登录的设备上扫码确认。\n- 首页新增群组房间标签，好友动态可以同时筛选多种活动。\n- 支持展示和编辑 VRChat 勋章，发送或回复戳一戳时可选择库存表情和自定义表情。\n- 可检查并选择领取商店免费道具和 VRC+ 礼包。\n优化\n\n- 大屏搜索支持并排查看结果和详情，剪贴板可以识别分享文案中的 VRChat 链接和内容 ID。\n- 世界标签按类别编辑，世界详情显示 AI 使用声明。收藏分组支持横向切换和长按管理。\n- Windows 启动更快，macOS 使用原生窗口控件。Android 选图支持系统照片选择器。\n- Android 和 iOS 新增用户体验改进计划。使用统计可在“隐私与数据”中关闭，崩溃和错误报告仍会发送。\n修复\n\n- 修复取消添加账号时退出当前会话，以及部分模型切换记录缺失的问题。\n- 修复 VRC+ 额外世界收藏夹未显示，以及收藏列表与编辑结果不同步的问题。\n- 修复桌面端首页滚动回跳和 macOS 窗口最小化后 Dock 缩略图缺失的问题。\n\nNew Features\n\n- Sign in with Steam, Meta, Google, Apple, or Discord, or scan a QR code with a device where you’re already signed in.\n- Find group instances in a dedicated Home tab and combine multiple fil…"
+        },
+        {
+          "version": "1.0.1",
+          "date": "2024-05-14",
+          "downloadURL": "https://github.com/vrcm-team/VRCM/releases/download/1.0.1/VRCM-v1.0.1.ipa",
+          "size": 10052483,
+          "localizedDescription": "Feat:\r\n1.新增版本更新校验功能\r\n2.调整设置按钮的位置与设置页面的布局\r\n3.增加LocationCard好友缩略图展开时的动画效果\r\n4.新增好友列表中离线好友最后登录时间的显示\r\nFix:\r\n1.修复ios无法点击设置按钮的bug\r\n2.修复触发滑动到顶部动画时手动阻止滑动动画导致任务取消,监听失效的bug\r\n3.修复主页个人描述的最大显示长度过小问题\r\nUpdate:\r\n1.修改部分文本翻译\r\n2.更新安卓应用的图标"
+        }
+      ]
+    },
+    {
+      "name": "TikTok++",
+      "bundleIdentifier": "com.zhiliaoapp.musically",
+      "developerName": "aJBbo",
+      "subtitle": "TikTok with added features.",
+      "localizedDescription": "AC - An awesome tweak for TikTok!\n\nFeatures:\n\n• No Ads\n• Download Videos\n• Download Musics\n• Show/Hide UI button\n• Copy video decription\n• Copy video link\n• Copy Music link\n• Auto Play Next Video\n• Show progress bar\n• Confirm like\n• Confirm comment like\n• Confirm comment dislike\n• Confirm follow\n• Save profile image\n• Copy profile information\n• Extend bio\n• Extend comment\n• Always open in Safari\n• Changing region\n• Fake verify blue mark\n• Fake Follower count\n• Fake Following count\n• Padlock",
+      "iconURL": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/50/70/42/50704260-89c4-2aa4-7740-4a6a621af5db/TikTok_AppIcon26-0-0-1x_U007epad-0-1-0-85-220.png/512x512bb.jpg",
+      "tintColor": "0b0b0b",
+      "category": "social",
+      "version": "47.7.0",
+      "versionDate": "2026-11-10",
+      "versionDescription": "• TikTok updated to v47.7.0\n• RXTikTok updated to v2.0.4",
+      "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/TikTok.v47.7.0.+.RXTikTok.v2.0.4.ipa",
+      "size": 541193819,
+      "versions": [
+        {
+          "version": "47.7.0",
+          "date": "2026-11-10",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/TikTok.v47.7.0.+.RXTikTok.v2.0.4.ipa",
+          "size": 541193819,
+          "localizedDescription": "• TikTok updated to v47.7.0\n• RXTikTok updated to v2.0.4"
+        },
+        {
+          "version": "47.6.0",
+          "date": "2026-11-03",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/TikTok.v47.6.0.+.gtok.v2.5.fixed.ipa",
+          "size": 520080338,
+          "localizedDescription": "• TikTok updated to v47.6.0\n• gtok updated to v2.5"
+        },
+        {
+          "version": "47.5.0",
+          "date": "2026-10-26",
+          "downloadURL": "https://github.com/WuXu1/WuXu1.github.io/releases/download/Latest/TikTok.v47.5.0.+.RXTikTok.v2.0.4.ipa",
+          "size": 531863321,
+          "localizedDescription": "• TikTok updated to v47.5.0\n• RXTikTok updated to v2.0.4"
+        }
+      ]
+    },
+    {
+      "name": "Swiftgram v11.2",
+      "bundleIdentifier": "app.swiftgram.ios112",
+      "developerName": "Akentech Ltd",
+      "subtitle": "Swiftgram - Telegram for iOS Supercharged",
+      "localizedDescription": "Supercharged Telegram experience — unlocked, feature-rich, secure messaging.\nStatus: ✅🔥",
+      "iconURL": "https://cdn.omnidev.org/swiftgram-we.png",
+      "tintColor": "f56d3e",
+      "category": "social",
+      "version": "11.2",
+      "versionDate": "2024-11-05",
+      "versionDescription": "",
+      "downloadURL": "https://cdn.omnidev.org/app_swiftgram_ios_11_2-a4.ipa",
+      "size": 73510912,
+      "versions": [
+        {
+          "version": "11.2",
+          "date": "2024-11-05",
+          "downloadURL": "https://cdn.omnidev.org/app_swiftgram_ios_11_2-a4.ipa",
+          "size": 73510912,
+          "localizedDescription": ""
+        }
+      ]
+    },
+    {
+      "name": "Bunny_Discord",
+      "bundleIdentifier": "com.hammerandchisel.bunny",
+      "developerName": "Bunny Development Team",
+      "subtitle": "The best discord Client, unfortuantely discontinued.",
+      "localizedDescription": "Best discord client, unfortunately discontinued. Still working.\n\nStatus: ✅🌟🔥",
+      "iconURL": "https://cdn.omnidev.org/Bunny_Pyoncord_224_0-s8.png",
+      "tintColor": "#3580F0",
+      "category": "social",
+      "version": "224.0",
+      "versionDate": "2024-04-10",
+      "versionDescription": "",
+      "downloadURL": "https://cdn.omnidev.org/Bunny_IPA_Edit-H0.ipa",
+      "size": 96468992,
+      "versions": [
+        {
+          "version": "224.0",
+          "date": "2024-04-10",
+          "downloadURL": "https://cdn.omnidev.org/Bunny_IPA_Edit-H0.ipa",
+          "size": 96468992,
+          "localizedDescription": ""
+        }
+      ]
+    },
+    {
+      "name": "StossyCord",
+      "bundleIdentifier": "com.stossy11.Stossycord",
+      "developerName": "Stossy11",
+      "subtitle": "Another cool Discord Client!",
+      "localizedDescription": "Another cool Discord client!\n\nStatus: ✅",
+      "iconURL": "https://cdn.omnidev.org/Stossycord-eB.png",
+      "tintColor": "#3580F0",
+      "category": "social",
+      "version": "224.0",
+      "versionDate": "2024-09-26",
+      "versionDescription": "",
+      "downloadURL": "https://github.com/Stossycord/Stossycord/releases/download/0.1.1/Stossycord.ipa",
+      "size": 96468992,
+      "versions": [
+        {
+          "version": "224.0",
+          "date": "2024-09-26",
+          "downloadURL": "https://github.com/Stossycord/Stossycord/releases/download/0.1.1/Stossycord.ipa",
+          "size": 96468992,
+          "localizedDescription": ""
+        }
+      ]
+    },
+    {
+      "name": "BH Twitter",
+      "bundleIdentifier": "com.atebits.Tweetie1",
+      "developerName": "Elon Musk",
+      "subtitle": "X, turned back into Twitter! (With Tweaks)",
+      "localizedDescription": "A tweak for X, bringing back the old look and feel of Twitter, while keeping the new functionality of X. Also has multiple tweaks from BHX++\n\nStatus: ✅🌟🔥",
+      "iconURL": "https://cdn.omnidev.org/twitter_2023_07_24-z7.png",
+      "tintColor": "#3580F0",
+      "category": "social",
+      "version": "1",
+      "versionDate": "2024-09-19",
+      "versionDescription": "",
+      "downloadURL": "https://cdn.omnidev.org/BH_Twitter_sideloaded_IPA_Edit-pN.ipa",
+      "size": 195238232,
+      "versions": [
+        {
+          "version": "1",
+          "date": "2024-09-19",
+          "downloadURL": "https://cdn.omnidev.org/BH_Twitter_sideloaded_IPA_Edit-pN.ipa",
+          "size": 195238232,
+          "localizedDescription": ""
+        }
+      ]
+    },
+    {
+      "name": "Revenge",
+      "bundleIdentifier": "com.hammerandchisel.homicide",
+      "developerName": "Palm",
+      "subtitle": "Homicidal Discord Client?",
+      "localizedDescription": "Revenge is a Vendetta/Bunny Alternative.\n\nStatus: ✅🔥",
+      "iconURL": "https://cdn.omnidev.org/IMG_5351-7I.png",
+      "tintColor": "#3580F0",
+      "category": "social",
+      "version": "252.0.0",
+      "versionDate": "2024-10-26",
+      "versionDescription": "",
+      "downloadURL": "https://cdn.omnidev.org/Revenge_discordnotrack_IPA_Edit-4G.ipa",
+      "size": 197037916,
+      "versions": [
+        {
+          "version": "252.0.0",
+          "date": "2024-10-26",
+          "downloadURL": "https://cdn.omnidev.org/Revenge_discordnotrack_IPA_Edit-4G.ipa",
+          "size": 197037916,
+          "localizedDescription": ""
+        }
+      ]
+    },
+    {
+      "name": "Fur Affinity",
+      "bundleIdentifier": "ceylo.FurAffinity",
+      "developerName": "Ceylo",
+      "subtitle": "An unofficial native app for the furaffinity.net website.",
+      "localizedDescription": "🐾 Connect with your furaffinity.net account and enjoy the furry community in a native app.\n\n📱 FEATURES\n- Browse the latest submissions from your followed artists, add favorites and leave comments!\n- Read and participate to artists journals.\n- Check received notes and notifications.\n- Browse user profiles to check their content and eventually follow them!\n\nThis app is opensource and its sources are available at https://github.com/Ceylo/FurAffinityApp\n\n🔗 Website: https://furaffinity.app\n🔗 Privacy policy: https://github.com/Ceylo/FurAffinityApp/blob/main/Privacy%20Policy.md",
+      "iconURL": "https://get.furaffinity.app/altstore/AppIconLG.heic",
+      "tintColor": "#3580F0",
+      "category": "social",
+      "version": "1.20",
+      "versionDate": "2026-11-19T19:00:00+01:00",
+      "versionDescription": "💬 The Fur Affinity app is available through AltStore PAL, AltStore Classic and SideStore on iOS, and through Obtainium on Android. See https://furaffinity.app/ for more details, and follow https://bsky.app/profile/ceylo-f.bsky.social for news about the app!\n\n⚠️ The iOS app now requires iOS 26.5 or later. Most of the changes in this release are for Android and are not listed here.\n\n🌟 Improvements\n- Tapping a submission notification shows the submission's picture right away, while the rest of the page loads.\n- Submission and user pages show placeholders for the date, buttons, description and banner while they load, instead of a blank area.\n\n🐞 Bugfixes\n- Fixed the recipient being editable when replying to a note, although the reply always went to the note's author.",
+      "downloadURL": "https://github.com/Ceylo/FurAffinityApp/releases/download/1.20/FurAffinity-1.20-be37089.ipa",
+      "size": 17084681,
+      "versions": [
+        {
+          "version": "1.20",
+          "date": "2026-11-19T19:00:00+01:00",
+          "downloadURL": "https://github.com/Ceylo/FurAffinityApp/releases/download/1.20/FurAffinity-1.20-be37089.ipa",
+          "size": 17084681,
+          "localizedDescription": "💬 The Fur Affinity app is available through AltStore PAL, AltStore Classic and SideStore on iOS, and through Obtainium on Android. See https://furaffinity.app/ for more details, and follow https://bsky.app/profile/ceylo-f.bsky.social for news about the app!\n\n⚠️ The iOS app now requires iOS 26.5 or later. Most of the changes in this release are for Android and are not listed here.\n\n🌟 Improvements\n- Tapping a submission notification shows the submission's picture right away, while the rest of the page loads.\n- Submission and user pages show placeholders for the date, buttons, description and banner while they load, instead of a blank area.\n\n🐞 Bugfixes\n- Fixed the recipient being editable when replying to a note, although the reply always went to the note's author."
+        },
+        {
+          "version": "1.19",
+          "date": "2026-10-14T19:00:00+01:00",
+          "downloadURL": "https://github.com/Ceylo/FurAffinityApp/releases/download/1.19/FurAffinity-1.19-2590090.ipa",
+          "size": 17058515,
+          "localizedDescription": "💬 The Fur Affinity app is available on iOS through AltStore PAL, AltStore Classic and SideStore, and through Obtainium on Android. See https://furaffinity.app/ for more details, and follow Ceylo on Bluesky for news about the app: https://bsky.app/profile/ceylo-f.bsky.social\n\n🐞 BUGFIXES\n- Fixed links in submission descriptions and comments not opening when the app was locked behind Face ID AND hidden. This addresses [#7](https://github.com/Ceylo/FurAffinityApp/issues/7)\n- Fixed avatars sometimes missing from iOS notifications, which showed the app icon instead.\n- Fixed pull-to-refresh on the Submissions feed sometimes doing nothing until you scrolled back to the top.\n- Cloudflare challenges that need a tap now show up right away, instead of after an 8-second wait.\n- Fixed a Cloudflare check running again on every app launch, even after it had been passed.\n\n📦 MISCELLANEOUS\n- The app can now send crash reports to help fix crashes. They contain only the call stack, device model, and system and app versions, with no account information. You can turn this off in Settings tab > Advanced > \"Send crash reports\" (the same option exists on Android).\n- On iOS 18, the Login button on the home screen now stands out from Register.\n- The app starts faster: the Submissions feed shows its first thumbnails up to 2 seconds sooner on a cold launch.\n- Comments on a submission load faster.\n\n⚠️ Note for AltStore Classic users: the app contains an extension. AltStore may ask during installation whether you want to keep the extension, which counts toward your weekly App ID limit. If you remove it, you lose the submission preview shown when you long-press an iOS notification."
+        },
+        {
+          "version": "1.18",
+          "date": "2026-07-13T20:00:00+01:00",
+          "downloadURL": "https://github.com/Ceylo/FurAffinityApp/releases/download/1.18/FurAffinity-1.18-a644589.ipa",
+          "size": 12969760,
+          "localizedDescription": "💬 The Fur Affinity app is available through AltStore PAL, AltStore World and SideStore. See https://furaffinity.app/ for more details.\n\n📱 FEATURES\n- Text (story) submissions can now be read natively in the app. A reflowing reader keeps most of the original formatting while adapting for mobile screen, with dark mode support. A Reflowed/Original toggle allows switching to the original formatting. Stories can be read in landscape as well, and can be saved to Files or shared.\n- Music (audio) submissions are now supported aswell with an inline streaming player, plus locked-screen playback controls.\n- New Explore mode in the Submissions tab lets you search furaffinity.net submissions, with filters for tags (include/exclude), author, rating, content type, gender, date range and sort order.\n\n🐞 BUGFIXES\n- Fixed missing avatars on some notifications.\n- Fixed CloudFlare-protected login on iOS 27.\n\n📦 MISCELLANEOUS\n- Background refresh is more reliable: queued notifications are posted in feed order, and resume correctly after interruption.\n- The app checks for newer submissions right after launch, instead of only displaying the previously seen submissions.\n- Comment threads are easier to follow: replies are now connected with thread lines and very deep sub-threads collapse automatically.\n- Inline GIFs in submission descriptions and comments now animate.\n- Support for iOS 17 has been removed. The app now requires iOS 18 or later.\n\n⚠️ Note for AltStore Classic users: the app contains an extension. You might get asked by AltStore upon installation whether you want to preserve the extension, which will count toward your weekly App ID limit. If you remove the app's extension, you'll lose preview of submissions on long press on iOS notifications."
+        }
+      ]
+    }
+  ]
+}
